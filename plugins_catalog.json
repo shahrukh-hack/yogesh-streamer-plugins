@@ -236,7 +236,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
     "description": "4K Movies Extension by HDHUB4U",
-    "fileSize": 140085,
+    "fileSize": 141401,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/FourKHDHub.cs3",
     "manifest": {
       "pluginClassName": "com.fourKHDHub.FourKHDHubProvider",
@@ -249,8 +249,8 @@
       "https://api.simkl.com",
       "https://api.themoviedb.org",
       "https://buymeacoffee.com",
-      "https://hblinks.",
-      "https://hdstream4u."
+      "https://cdn.jsdelivr.net",
+      "https://hblinks."
     ],
     "pluginClassName": "com.fourKHDHub.FourKHDHubProvider",
     "manifestVersion": 42
@@ -266,7 +266,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Indian Multi-language 4K Provider",
-    "fileSize": 127721,
+    "fileSize": 128991,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/UHDmoviesProvider.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.UHDmoviesProviderPlugin",
@@ -278,9 +278,9 @@
       "https://api.simkl.com",
       "https://api.themoviedb.org",
       "https://buymeacoffee.com",
+      "https://cdn.jsdelivr.net",
       "https://driveleech.net",
-      "https://driveleech.org",
-      "https://driveleech.pro"
+      "https://driveleech.org"
     ],
     "pluginClassName": "com.phisher98.UHDmoviesProviderPlugin",
     "manifestVersion": 46
@@ -671,7 +671,7 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2253393,
+    "fileSize": 2254371,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/StreamPlay.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.StreamPlayPlugin",
@@ -816,7 +816,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/toonstream.png",
     "description": "ToonStream Multi Language",
-    "fileSize": 125927,
+    "fileSize": 127226,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Toonstream.cs3",
     "manifest": {
       "pluginClassName": "com.Toonstream.ToonstreamProvider",
@@ -829,8 +829,8 @@
       "https://as-cdn26.top",
       "https://blakiteapi.xyz",
       "https://buymeacoffee.com",
-      "https://cdnwish.com",
-      "https://cloudy.upns.one"
+      "https://cdn.jsdelivr.net",
+      "https://cdnwish.com"
     ],
     "pluginClassName": "com.Toonstream.ToonstreamProvider",
     "manifestVersion": 13
@@ -1247,7 +1247,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "High-speed HDhub4u scraper stream provider",
-    "fileSize": 156560,
+    "fileSize": 157493,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/HDhub4u.cs3",
     "manifest": {
       "pluginClassName": "com.hdhub4u.HDhub4uPlugin",
@@ -1258,10 +1258,10 @@
     "discoveredEndpoints": [
       "https://api.themoviedb.org",
       "https://buymeacoffee.com",
+      "https://cdn.jsdelivr.net",
       "https://hblinks.",
       "https://hdstream4u.com",
-      "https://hubcdn.",
-      "https://hubcloud."
+      "https://hubcdn."
     ],
     "pluginClassName": "com.hdhub4u.HDhub4uPlugin",
     "manifestVersion": 58
