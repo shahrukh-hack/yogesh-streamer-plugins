@@ -3,29 +3,28 @@
     "id": "Netmirror",
     "name": "Netmirror (Netflix/Prime/Hotstar)",
     "internalName": "Netmirror",
-    "version": 116,
+    "version": 117,
     "types": [
       "Movie",
       "TvSeries"
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
-    "fileSize": 92750,
+    "fileSize": 95032,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Netmirror.cs3",
     "manifest": {
       "requiresResources": true,
-      "version": 116,
+      "version": 117,
       "pluginClassName": "com.horis.cncverse.CNCVersePlugin",
       "name": "CNC Verse"
     },
     "discoveredEndpoints": [
       "https://cncverse.pages.dev",
       "https://imgcdn.kim",
-      "https://net22.cc",
-      "https://net52.cc"
+      "https://net89.cc"
     ],
     "pluginClassName": "com.horis.cncverse.CNCVersePlugin",
-    "manifestVersion": 116
+    "manifestVersion": 117
   },
   {
     "id": "GoldenAudiobook",
@@ -174,7 +173,7 @@
     ],
     "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/Moviesmod/icon.png",
     "description": "Includes TopMovies",
-    "fileSize": 210482,
+    "fileSize": 235504,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Moviesmod.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.moviesmod.Moviesmod",
@@ -183,12 +182,12 @@
       "requiresResources": false
     },
     "discoveredEndpoints": [
+      "https://1.1.1.1",
+      "https://8.8.8.8",
+      "https://9.9.9.9",
       "https://animeav1.uns.bio",
       "https://api.gofile.io",
-      "https://api.tmdb.org",
-      "https://buymeacoffee.com",
-      "https://cloudy.upns.one",
-      "https://driveleech."
+      "https://api.tmdb.org"
     ],
     "pluginClassName": "com.phisher98.moviesmod.Moviesmod",
     "manifestVersion": 38
@@ -206,7 +205,7 @@
     ],
     "iconUrl": "https://github.com/SaurabhKaperwan/CSX/raw/refs/heads/master/MoviesDrive/icon.png",
     "description": "High Quality Movies and TV Shows",
-    "fileSize": 206224,
+    "fileSize": 230794,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/MoviesDrive.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.moviesdrive.MoviesDrive",
@@ -215,12 +214,12 @@
       "requiresResources": false
     },
     "discoveredEndpoints": [
+      "https://1.1.1.1",
+      "https://8.8.8.8",
+      "https://9.9.9.9",
       "https://animeav1.uns.bio",
       "https://api.gofile.io",
-      "https://api.tmdb.org",
-      "https://buymeacoffee.com",
-      "https://cloudy.upns.one",
-      "https://driveleech."
+      "https://api.tmdb.org"
     ],
     "pluginClassName": "com.phisher98.moviesdrive.MoviesDrive",
     "manifestVersion": 38
@@ -236,7 +235,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
     "description": "4K Movies Extension by HDHUB4U",
-    "fileSize": 203791,
+    "fileSize": 229180,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/FourKHDHub.cs3",
     "manifest": {
       "pluginClassName": "com.fourKHDHub.FourKHDHubProvider",
@@ -245,12 +244,12 @@
       "requiresResources": false
     },
     "discoveredEndpoints": [
+      "https://1.1.1.1",
       "https://4khdhub.dad",
+      "https://8.8.8.8",
+      "https://9.9.9.9",
       "https://animeav1.uns.bio",
-      "https://api.gofile.io",
-      "https://api.simkl.com",
-      "https://api.tmdb.org",
-      "https://buymeacoffee.com"
+      "https://api.gofile.io"
     ],
     "pluginClassName": "com.fourKHDHub.FourKHDHubProvider",
     "manifestVersion": 47
@@ -266,7 +265,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Indian Multi-language 4K Provider",
-    "fileSize": 195425,
+    "fileSize": 220525,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/UHDmoviesProvider.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.UHDmoviesProviderPlugin",
@@ -275,12 +274,12 @@
       "requiresResources": false
     },
     "discoveredEndpoints": [
+      "https://1.1.1.1",
+      "https://8.8.8.8",
+      "https://9.9.9.9",
       "https://animeav1.uns.bio",
       "https://api.gofile.io",
-      "https://api.simkl.com",
-      "https://api.tmdb.org",
-      "https://buymeacoffee.com",
-      "https://cdn.jsdelivr.net"
+      "https://api.simkl.com"
     ],
     "pluginClassName": "com.phisher98.UHDmoviesProviderPlugin",
     "manifestVersion": 51
@@ -630,18 +629,18 @@
     "id": "MovieBoxProvider",
     "name": "MovieBoxProvider",
     "internalName": "MovieBoxProvider",
-    "version": 55,
+    "version": 56,
     "types": [
       "Movie",
       "TvSeries"
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Multi Language Movies and Series Provider",
-    "fileSize": 94904,
+    "fileSize": 96134,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/MovieBoxProvider.cs3",
     "manifest": {
       "requiresResources": false,
-      "version": 55,
+      "version": 56,
       "pluginClassName": "com.cncverse.MovieBoxProviderPlugin",
       "name": "MovieBoxProvider"
     },
@@ -654,13 +653,13 @@
       "https://movie-box.co"
     ],
     "pluginClassName": "com.cncverse.MovieBoxProviderPlugin",
-    "manifestVersion": 55
+    "manifestVersion": 56
   },
   {
     "id": "StreamPlay",
     "name": "StreamPlay (Multi-API Hollywood & Shows)",
     "internalName": "StreamPlay",
-    "version": 742,
+    "version": 743,
     "types": [
       "AsianDrama",
       "TvSeries",
@@ -671,12 +670,12 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2531975,
+    "fileSize": 2555054,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/StreamPlay.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.StreamPlayPlugin",
       "name": "StreamPlay",
-      "version": 742,
+      "version": 743,
       "requiresResources": false
     },
     "discoveredEndpoints": [
@@ -684,11 +683,11 @@
       "https://api.anilight.live",
       "http://127.0.0.1",
       "http://tellygossips.net",
-      "https://4animo.xyz",
-      "https://a.111477.xyz"
+      "https://1.1.1.1",
+      "https://4animo.xyz"
     ],
     "pluginClassName": "com.phisher98.StreamPlayPlugin",
-    "manifestVersion": 742
+    "manifestVersion": 743
   },
   {
     "id": "TamilUltraProvider",
@@ -725,7 +724,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Sports Live Streams (FanCode)",
-    "fileSize": 168072,
+    "fileSize": 193661,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/PublicSportsIPTV.cs3",
     "manifest": {
       "pluginClassName": "com.PublicSportsIPTV.PublicSportsIPTVProvider",
@@ -734,12 +733,12 @@
       "requiresResources": false
     },
     "discoveredEndpoints": [
+      "https://1.1.1.1",
+      "https://8.8.8.8",
+      "https://9.9.9.9",
       "https://animeav1.uns.bio",
       "https://api.gofile.io",
-      "https://buymeacoffee.com",
-      "https://cloudy.upns.one",
-      "https://driveleech.",
-      "https://driveseed."
+      "https://buymeacoffee.com"
     ],
     "pluginClassName": "com.PublicSportsIPTV.PublicSportsIPTVProvider",
     "manifestVersion": 6
@@ -817,7 +816,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/toonstream.png",
     "description": "ToonStream Multi Language",
-    "fileSize": 205175,
+    "fileSize": 230615,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Toonstream.cs3",
     "manifest": {
       "pluginClassName": "com.Toonstream.ToonstreamProvider",
@@ -826,12 +825,12 @@
       "requiresResources": false
     },
     "discoveredEndpoints": [
+      "https://1.1.1.1",
+      "https://8.8.8.8",
+      "https://9.9.9.9",
       "https://abyssplayer.com",
       "https://animeav1.uns.bio",
-      "https://api.gofile.io",
-      "https://as-cdn26.top",
-      "https://blakiteapi.xyz",
-      "https://buymeacoffee.com"
+      "https://api.gofile.io"
     ],
     "pluginClassName": "com.Toonstream.ToonstreamProvider",
     "manifestVersion": 15
@@ -877,7 +876,7 @@
     ],
     "iconUrl": "https://animedekho.tv/wp-content/uploads/2026/10/AnimeDekho-Logo.png",
     "description": "Includes AnimeDekho,OnePace(DUB,SUB) and HindiSubAnime",
-    "fileSize": 263982,
+    "fileSize": 288593,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AnimeDekhoProvider.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.AnimeDekhoPlugin",
@@ -886,12 +885,12 @@
       "requiresResources": false
     },
     "discoveredEndpoints": [
+      "https://1.1.1.1",
+      "https://8.8.8.8",
+      "https://9.9.9.9",
       "https://abyssplayer.com",
       "https://animeav1.uns.bio",
-      "https://animedekho.co",
-      "https://animedekho.tv",
-      "https://animeworld.site",
-      "https://animezia.cloud"
+      "https://animedekho.co"
     ],
     "pluginClassName": "com.phisher98.AnimeDekhoPlugin",
     "manifestVersion": 77
@@ -1100,18 +1099,18 @@
     "id": "MovieBoxProviderIN",
     "name": "MovieBoxProviderIN",
     "internalName": "MovieBoxProviderIN",
-    "version": 57,
+    "version": 58,
     "types": [
       "Movie",
       "TvSeries"
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
-    "fileSize": 92434,
+    "fileSize": 93561,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/MovieBoxProviderIN.cs3",
     "manifest": {
       "requiresResources": false,
-      "version": 57,
+      "version": 58,
       "pluginClassName": "com.cncverse.MovieBoxProviderINPlugin",
       "name": "MovieBoxProviderIN"
     },
@@ -1124,7 +1123,7 @@
       "https://movie-box.co"
     ],
     "pluginClassName": "com.cncverse.MovieBoxProviderINPlugin",
-    "manifestVersion": 57
+    "manifestVersion": 58
   },
   {
     "id": "M3UPlaylistPlayerProvider",
@@ -1160,7 +1159,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Includes PirateIPTV,Sports IPTV,Japanese IPTV,Sony IPTV",
-    "fileSize": 167131,
+    "fileSize": 192651,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/QuickIPTV.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.QuickIPTVPlugin",
@@ -1169,12 +1168,12 @@
       "requiresResources": false
     },
     "discoveredEndpoints": [
+      "https://1.1.1.1",
+      "https://8.8.8.8",
+      "https://9.9.9.9",
       "https://animeav1.uns.bio",
       "https://api.gofile.io",
-      "https://buymeacoffee.com",
-      "https://cloudy.upns.one",
-      "https://driveleech.",
-      "https://driveseed."
+      "https://buymeacoffee.com"
     ],
     "pluginClassName": "com.phisher98.QuickIPTVPlugin",
     "manifestVersion": 9
@@ -1249,7 +1248,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "High-speed HDhub4u scraper stream provider",
-    "fileSize": 220761,
+    "fileSize": 245879,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/HDhub4u.cs3",
     "manifest": {
       "pluginClassName": "com.hdhub4u.HDhub4uPlugin",
@@ -1258,12 +1257,12 @@
       "requiresResources": false
     },
     "discoveredEndpoints": [
+      "https://1.1.1.1",
+      "https://8.8.8.8",
+      "https://9.9.9.9",
       "https://animeav1.uns.bio",
       "https://api.gofile.io",
-      "https://api.tmdb.org",
-      "https://buymeacoffee.com",
-      "https://cdn.jsdelivr.net",
-      "https://cloudy.upns.one"
+      "https://api.tmdb.org"
     ],
     "pluginClassName": "com.hdhub4u.HDhub4uPlugin",
     "manifestVersion": 63
@@ -1280,7 +1279,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/animepahe.png",
     "description": "Animes (SUB/DUB)",
-    "fileSize": 337361,
+    "fileSize": 362863,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AnimePahe.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.AnimePaheProviderPlugin",
@@ -1289,12 +1288,12 @@
       "requiresResources": false
     },
     "discoveredEndpoints": [
+      "https://1.1.1.1",
+      "https://8.8.8.8",
+      "https://9.9.9.9",
       "https://animeav1.uns.bio",
       "https://animepahe.pw",
-      "https://api.ani.zip",
-      "https://api.gofile.io",
-      "https://buymeacoffee.com",
-      "https://cloudy.upns.one"
+      "https://api.ani.zip"
     ],
     "pluginClassName": "com.phisher98.AnimePaheProviderPlugin",
     "manifestVersion": 65
@@ -1399,7 +1398,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Contains BollyZone",
-    "fileSize": 186576,
+    "fileSize": 212479,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Desicinemas.cs3",
     "manifest": {
       "pluginClassName": "com.Desicinemas.DesicinemasPlugin",
@@ -1409,11 +1408,11 @@
     },
     "discoveredEndpoints": [
       "http://tellygossips.net",
+      "https://1.1.1.1",
+      "https://8.8.8.8",
+      "https://9.9.9.9",
       "https://animeav1.uns.bio",
-      "https://api.gofile.io",
-      "https://buymeacoffee.com",
-      "https://cloudy.upns.one",
-      "https://desicinemas.phisherdesicinema.workers.dev"
+      "https://api.gofile.io"
     ],
     "pluginClassName": "com.Desicinemas.DesicinemasPlugin",
     "manifestVersion": 21
@@ -1489,7 +1488,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Includes Rogmovies, GokuHD",
-    "fileSize": 213773,
+    "fileSize": 238926,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/VegaMovies.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.vegamovies.VegaMovies",
@@ -1498,12 +1497,12 @@
       "requiresResources": false
     },
     "discoveredEndpoints": [
+      "https://1.1.1.1",
+      "https://8.8.8.8",
+      "https://9.9.9.9",
       "https://animeav1.uns.bio",
       "https://api.gofile.io",
-      "https://api.tmdb.org",
-      "https://buymeacoffee.com",
-      "https://cloudy.upns.one",
-      "https://driveleech."
+      "https://api.tmdb.org"
     ],
     "pluginClassName": "com.phisher98.vegamovies.VegaMovies",
     "manifestVersion": 88
