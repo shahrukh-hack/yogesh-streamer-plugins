@@ -228,19 +228,19 @@
     "id": "FourKHDHub",
     "name": "FourKHDHub (4K Ultra HD)",
     "internalName": "FourKHDHub",
-    "version": 47,
+    "version": 48,
     "types": [
       "Movie",
       "TvSeries"
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/4KHDHUB-Bright-Logo.png",
     "description": "4K Movies Extension by HDHUB4U",
-    "fileSize": 230943,
+    "fileSize": 231400,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/FourKHDHub.cs3",
     "manifest": {
       "pluginClassName": "com.fourKHDHub.FourKHDHubProvider",
       "name": "FourKHDHub",
-      "version": 47,
+      "version": 48,
       "requiresResources": false
     },
     "discoveredEndpoints": [
@@ -252,25 +252,25 @@
       "https://api.gofile.io"
     ],
     "pluginClassName": "com.fourKHDHub.FourKHDHubProvider",
-    "manifestVersion": 47
+    "manifestVersion": 48
   },
   {
     "id": "UHDmoviesProvider",
     "name": "UHDmovies (4K Ultra HD)",
     "internalName": "UHDmoviesProvider",
-    "version": 51,
+    "version": 52,
     "types": [
       "Movie",
       "TvSeries"
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Indian Multi-language 4K Provider",
-    "fileSize": 222164,
+    "fileSize": 222582,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/UHDmoviesProvider.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.UHDmoviesProviderPlugin",
       "name": "UHDmoviesProvider",
-      "version": 51,
+      "version": 52,
       "requiresResources": false
     },
     "discoveredEndpoints": [
@@ -282,7 +282,7 @@
       "https://api.simkl.com"
     ],
     "pluginClassName": "com.phisher98.UHDmoviesProviderPlugin",
-    "manifestVersion": 51
+    "manifestVersion": 52
   },
   {
     "id": "MLSBDProvider",
@@ -659,7 +659,7 @@
     "id": "StreamPlay",
     "name": "StreamPlay (Multi-API Hollywood & Shows)",
     "internalName": "StreamPlay",
-    "version": 744,
+    "version": 745,
     "types": [
       "AsianDrama",
       "TvSeries",
@@ -670,12 +670,12 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2556047,
+    "fileSize": 2464996,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/StreamPlay.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.StreamPlayPlugin",
       "name": "StreamPlay",
-      "version": 744,
+      "version": 745,
       "requiresResources": false
     },
     "discoveredEndpoints": [
@@ -687,7 +687,7 @@
       "https://4animo.xyz"
     ],
     "pluginClassName": "com.phisher98.StreamPlayPlugin",
-    "manifestVersion": 744
+    "manifestVersion": 745
   },
   {
     "id": "TamilUltraProvider",
@@ -806,7 +806,7 @@
     "id": "Toonstream",
     "name": "Toonstream (Hindi Cartoons & Anime)",
     "internalName": "Toonstream",
-    "version": 15,
+    "version": 16,
     "types": [
       "AnimeMovie",
       "Anime",
@@ -816,12 +816,12 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/toonstream.png",
     "description": "ToonStream Multi Language",
-    "fileSize": 232396,
+    "fileSize": 232907,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Toonstream.cs3",
     "manifest": {
       "pluginClassName": "com.Toonstream.ToonstreamProvider",
       "name": "Toonstream",
-      "version": 15,
+      "version": 16,
       "requiresResources": false
     },
     "discoveredEndpoints": [
@@ -833,7 +833,7 @@
       "https://api.gofile.io"
     ],
     "pluginClassName": "com.Toonstream.ToonstreamProvider",
-    "manifestVersion": 15
+    "manifestVersion": 16
   },
   {
     "id": "TamilDhoolProvider",
@@ -1241,19 +1241,19 @@
     "id": "HDhub4u",
     "name": "HDhub4u (Bollywood & South)",
     "internalName": "HDhub4u",
-    "version": 63,
+    "version": 64,
     "types": [
       "Movie",
       "TvSeries"
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "High-speed HDhub4u scraper stream provider",
-    "fileSize": 247434,
+    "fileSize": 247804,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/HDhub4u.cs3",
     "manifest": {
       "pluginClassName": "com.hdhub4u.HDhub4uPlugin",
       "name": "HDhub4u",
-      "version": 63,
+      "version": 64,
       "requiresResources": false
     },
     "discoveredEndpoints": [
@@ -1265,7 +1265,7 @@
       "https://api.tmdb.org"
     ],
     "pluginClassName": "com.hdhub4u.HDhub4uPlugin",
-    "manifestVersion": 63
+    "manifestVersion": 64
   },
   {
     "id": "AnimePahe",
