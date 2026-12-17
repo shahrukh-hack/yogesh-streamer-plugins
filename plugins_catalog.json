@@ -954,17 +954,17 @@
     "id": "PlayZTVProvider",
     "name": "PlayZTVProvider",
     "internalName": "PlayZTVProvider",
-    "version": 49,
+    "version": 50,
     "types": [
       "Live"
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Watch Live TV channels & sports via PlayZTV",
-    "fileSize": 118992,
+    "fileSize": 118939,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/PlayZTVProvider.cs3",
     "manifest": {
       "requiresResources": true,
-      "version": 49,
+      "version": 50,
       "pluginClassName": "com.cncverse.PlayZTVPlugin",
       "name": "PlayZTVProvider"
     },
@@ -977,7 +977,7 @@
       "https://playztv2828.store"
     ],
     "pluginClassName": "com.cncverse.PlayZTVPlugin",
-    "manifestVersion": 49
+    "manifestVersion": 50
   },
   {
     "id": "AllOtt",
