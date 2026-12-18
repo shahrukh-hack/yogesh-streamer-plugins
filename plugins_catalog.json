@@ -659,7 +659,7 @@
     "id": "StreamPlay",
     "name": "StreamPlay (Multi-API Hollywood & Shows)",
     "internalName": "StreamPlay",
-    "version": 752,
+    "version": 762,
     "types": [
       "AsianDrama",
       "TvSeries",
@@ -670,12 +670,12 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2371372,
+    "fileSize": 2445543,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/StreamPlay.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.StreamPlayPlugin",
       "name": "StreamPlay",
-      "version": 752,
+      "version": 762,
       "requiresResources": false
     },
     "discoveredEndpoints": [
@@ -687,7 +687,7 @@
       "https://4animo.xyz"
     ],
     "pluginClassName": "com.phisher98.StreamPlayPlugin",
-    "manifestVersion": 752
+    "manifestVersion": 762
   },
   {
     "id": "TamilUltraProvider",
