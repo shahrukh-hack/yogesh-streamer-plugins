@@ -175,31 +175,31 @@
     "id": "MovieBoxProvider",
     "name": "MovieBoxProvider",
     "internalName": "MovieBoxProvider",
-    "version": 56,
+    "version": 57,
     "types": [
       "Movie",
       "TvSeries"
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Multi Language Movies and Series Provider",
-    "fileSize": 96134,
+    "fileSize": 94089,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/MovieBoxProvider.cs3",
     "manifest": {
       "requiresResources": false,
-      "version": 56,
+      "version": 57,
       "pluginClassName": "com.cncverse.MovieBoxProviderPlugin",
       "name": "MovieBoxProvider"
     },
     "discoveredEndpoints": [
+      "https://123moviesfree.club",
       "https://api.themoviedb.org",
       "https://api3.aoneroom.com",
       "https://apig.inmoviebox.com",
       "https://cncverse.pages.dev",
-      "https://image.tmdb.org",
-      "https://movie-box.co"
+      "https://h5-api.aoneroom.com"
     ],
     "pluginClassName": "com.cncverse.MovieBoxProviderPlugin",
-    "manifestVersion": 56
+    "manifestVersion": 57
   },
   {
     "id": "FourKHDHub",
@@ -869,31 +869,31 @@
     "id": "MovieBoxProviderIN",
     "name": "MovieBoxProviderIN",
     "internalName": "MovieBoxProviderIN",
-    "version": 58,
+    "version": 59,
     "types": [
       "Movie",
       "TvSeries"
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
-    "fileSize": 93561,
+    "fileSize": 91776,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/MovieBoxProviderIN.cs3",
     "manifest": {
       "requiresResources": false,
-      "version": 58,
+      "version": 59,
       "pluginClassName": "com.cncverse.MovieBoxProviderINPlugin",
       "name": "MovieBoxProviderIN"
     },
     "discoveredEndpoints": [
+      "https://123moviesfree.club",
       "https://api.themoviedb.org",
       "https://api3.aoneroom.com",
       "https://apig.inmoviebox.com",
       "https://cncverse.pages.dev",
-      "https://image.tmdb.org",
-      "https://movie-box.co"
+      "https://h5-api.aoneroom.com"
     ],
     "pluginClassName": "com.cncverse.MovieBoxProviderINPlugin",
-    "manifestVersion": 58
+    "manifestVersion": 59
   },
   {
     "id": "Netmirror",
@@ -1004,7 +1004,7 @@
     "id": "StreamPlay",
     "name": "StreamPlay (Multi-API Hollywood & Shows)",
     "internalName": "StreamPlay",
-    "version": 771,
+    "version": 774,
     "types": [
       "AsianDrama",
       "TvSeries",
@@ -1015,12 +1015,12 @@
     ],
     "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
     "description": "#1 best extension based on MultiAPI",
-    "fileSize": 2498528,
+    "fileSize": 2575270,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/StreamPlay.cs3",
     "manifest": {
       "pluginClassName": "com.phisher98.StreamPlayPlugin",
       "name": "StreamPlay",
-      "version": 771,
+      "version": 774,
       "requiresResources": false
     },
     "discoveredEndpoints": [
@@ -1032,7 +1032,7 @@
       "http://tellygossips.net"
     ],
     "pluginClassName": "com.phisher98.StreamPlayPlugin",
-    "manifestVersion": 771
+    "manifestVersion": 774
   },
   {
     "id": "HDhub4u",
