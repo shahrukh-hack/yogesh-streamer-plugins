@@ -175,18 +175,18 @@
     "id": "MovieBoxProvider",
     "name": "MovieBoxProvider",
     "internalName": "MovieBoxProvider",
-    "version": 57,
+    "version": 58,
     "types": [
       "Movie",
       "TvSeries"
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Multi Language Movies and Series Provider",
-    "fileSize": 94089,
+    "fileSize": 96452,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/MovieBoxProvider.cs3",
     "manifest": {
       "requiresResources": false,
-      "version": 57,
+      "version": 58,
       "pluginClassName": "com.cncverse.MovieBoxProviderPlugin",
       "name": "MovieBoxProvider"
     },
@@ -199,7 +199,7 @@
       "https://h5-api.aoneroom.com"
     ],
     "pluginClassName": "com.cncverse.MovieBoxProviderPlugin",
-    "manifestVersion": 57
+    "manifestVersion": 58
   },
   {
     "id": "FourKHDHub",
@@ -696,7 +696,7 @@
     "id": "MovieLinkBDProvider",
     "name": "MovieLinkBDProvider",
     "internalName": "MovieLinkBDProvider",
-    "version": 29,
+    "version": 30,
     "types": [
       "Movie",
       "TvSeries",
@@ -705,22 +705,22 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "MovieLinkBD - Largest Movie Download Site in Bangladesh",
-    "fileSize": 64684,
+    "fileSize": 64843,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/MovieLinkBDProvider.cs3",
     "manifest": {
       "requiresResources": false,
-      "version": 29,
+      "version": 30,
       "pluginClassName": "com.cncverse.MovieLinkBDPlugin",
       "name": "MovieLinkBDProvider"
     },
     "discoveredEndpoints": [
-      "https://2gsyne.movielinkbd.at",
       "https://cncverse.pages.dev",
       "https://movielinkbd.com",
+      "https://movielinkbd.tv",
       "https://www.youtube.com"
     ],
     "pluginClassName": "com.cncverse.MovieLinkBDPlugin",
-    "manifestVersion": 29
+    "manifestVersion": 30
   },
   {
     "id": "PublicSportsIPTV",
@@ -869,18 +869,18 @@
     "id": "MovieBoxProviderIN",
     "name": "MovieBoxProviderIN",
     "internalName": "MovieBoxProviderIN",
-    "version": 59,
+    "version": 60,
     "types": [
       "Movie",
       "TvSeries"
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Multi Language Movies and Series Provider (Local homepage based on region)",
-    "fileSize": 91776,
+    "fileSize": 94002,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/MovieBoxProviderIN.cs3",
     "manifest": {
       "requiresResources": false,
-      "version": 59,
+      "version": 60,
       "pluginClassName": "com.cncverse.MovieBoxProviderINPlugin",
       "name": "MovieBoxProviderIN"
     },
@@ -893,7 +893,7 @@
       "https://h5-api.aoneroom.com"
     ],
     "pluginClassName": "com.cncverse.MovieBoxProviderINPlugin",
-    "manifestVersion": 59
+    "manifestVersion": 60
   },
   {
     "id": "Netmirror",
@@ -1481,19 +1481,19 @@
     "id": "Desicinemas",
     "name": "Desicinemas (Hindi HD)",
     "internalName": "Desicinemas",
-    "version": 21,
+    "version": 22,
     "types": [
       "Movie",
       "TvSeries"
     ],
     "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
     "description": "Contains BollyZone",
-    "fileSize": 214699,
+    "fileSize": 224619,
     "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Desicinemas.cs3",
     "manifest": {
       "pluginClassName": "com.Desicinemas.DesicinemasPlugin",
       "name": "Desicinemas",
-      "version": 21,
+      "version": 22,
       "requiresResources": false
     },
     "discoveredEndpoints": [
@@ -1505,6 +1505,6 @@
       "https://animeav1.uns.bio"
     ],
     "pluginClassName": "com.Desicinemas.DesicinemasPlugin",
-    "manifestVersion": 21
+    "manifestVersion": 22
   }
 ]
