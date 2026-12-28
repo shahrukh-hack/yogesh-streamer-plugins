@@ -34,6 +34,11 @@ const UPSTREAM_SOURCES = [
         name: 'Raghav (KSHITIJ8473)',
         baseUrl: 'https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds',
         manifestUrl: 'https://raw.githubusercontent.com/KSHITIJ8473/raghav/builds/plugins.json'
+    },
+    {
+        name: 'Redowan (redowan99)',
+        baseUrl: 'https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds',
+        manifestUrl: 'https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/plugins.json'
     }
 ];
 

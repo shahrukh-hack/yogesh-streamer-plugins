@@ -6,7 +6,7 @@ import re
 import os
 import json
 
-base_dir = r'C:\Users\yoges\.gemini\antigravity\scratch\yogesh-streamer-plugins'
+base_dir = os.path.dirname(os.path.abspath(__file__))
 plugins_json_path = os.path.join(base_dir, 'plugins.json')
 output_json_path = os.path.join(base_dir, 'scrapers.json')
 
