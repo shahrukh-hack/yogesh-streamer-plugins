@@ -135,7 +135,7 @@
       "id": "AnimeDekhoProvider",
       "name": "AnimeDekhoProvider",
       "internalName": "AnimeDekhoProvider",
-      "version": 79,
+      "version": 80,
       "pluginClass": "com.phisher98.AnimeDekhoPlugin",
       "authors": [
         "Yogesh",
@@ -166,6 +166,7 @@
         "animeworld.site",
         "animezia.cloud",
         "api.gofile.io",
+        "api.tmdb.org",
         "as-cdn21.top",
         "as-cdn26.top",
         "blakiteapi.xyz",
@@ -188,6 +189,7 @@
         "hubcdn.*",
         "hubcloud.*",
         "hubstream.*",
+        "image.tmdb.org",
         "multimovies.cloud",
         "nuvorel.top",
         "omg10.com",
@@ -214,7 +216,7 @@
         "https://enc-dec.app/api/dec-abyss"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AnimeDekhoProvider.cs3",
-      "fileSize": 348752,
+      "fileSize": 360279,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -358,13 +360,13 @@
       "id": "BanglaPlex",
       "name": "BanglaPlex",
       "internalName": "BanglaPlex",
-      "version": 5,
-      "pluginClass": "com.redowan.BanglaPlexPlugin",
+      "version": 12,
+      "pluginClass": "com.BanglaPlex.BanglaPlexProvider",
       "authors": [
         "Redowan"
       ],
       "language": "bn",
-      "description": "BanglaPlex Movies & Web Series",
+      "description": "BanglaPlex",
       "iconUrl": "https://banglaplex.one/uploads/system_logo/favicon_61916a9838d38.png",
       "tvTypes": [
         "Movie",
@@ -378,26 +380,47 @@
         "drmClearKey": false
       },
       "targetDomains": [
-        "banglaplex.one",
-        "gdflix.cfd",
-        "gdflix.dev",
-        "gdflix.io",
-        "gdflix.vip",
-        "hgcloud.to",
-        "new1.gdflix.io",
-        "new10.gdflix.io",
-        "new2.gdflix.io",
-        "new3.gdflix.io",
-        "new4.gdflix.io",
-        "pastetot.com",
-        "pasteurl.net",
-        "streamhg.com",
-        "streamhg.to",
-        "vibuxer.com"
+        "abyssplayer.com",
+        "animeav1.uns.bio",
+        "api.gofile.io",
+        "banglaplex.click",
+        "bpx.rpmvid.site",
+        "buymeacoffee.com",
+        "bysekoze.com",
+        "cloudy.upns.one",
+        "enc-dec.app",
+        "filemoon.sx",
+        "geo.dailymotion.com",
+        "ghbrisk.com",
+        "gofile.io",
+        "goflix.sbs",
+        "hdstream4u.com",
+        "hglink.to",
+        "hubcdn.*",
+        "hubstream.*",
+        "iplayerhls.com",
+        "nuvorel.top",
+        "omg10.com",
+        "pixeldrain.dev",
+        "player.abyssplayer.com",
+        "playhydrax.com",
+        "plextream.work",
+        "rumble.com",
+        "short.icu",
+        "vidmoly.biz",
+        "vtbe.to",
+        "waaw.to",
+        "wishfast.top",
+        "www.dailymotion.com",
+        "www.febbox.com",
+        "xcloud.click",
+        "xcloud.forum"
       ],
-      "apiEndpoints": [],
+      "apiEndpoints": [
+        "https://enc-dec.app/api/dec-abyss"
+      ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/BanglaPlex.cs3",
-      "fileSize": 41199,
+      "fileSize": 199436,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -815,7 +838,7 @@
       "id": "Desicinemas",
       "name": "Desicinemas",
       "internalName": "Desicinemas",
-      "version": 22,
+      "version": 23,
       "pluginClass": "com.Desicinemas.DesicinemasPlugin",
       "authors": [
         "Yogesh"
@@ -878,7 +901,7 @@
         "https://enc-dec.app/api/dec-abyss"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Desicinemas.cs3",
-      "fileSize": 224619,
+      "fileSize": 224342,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -1729,7 +1752,7 @@
       "id": "Netmirror",
       "name": "CNC Verse",
       "internalName": "Netmirror",
-      "version": 117,
+      "version": 118,
       "pluginClass": "com.horis.cncverse.CNCVersePlugin",
       "authors": [
         "Yogesh"
@@ -1757,7 +1780,7 @@
         "https://cncverse.pages.dev/api/stats"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Netmirror.cs3",
-      "fileSize": 95032,
+      "fileSize": 96705,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
