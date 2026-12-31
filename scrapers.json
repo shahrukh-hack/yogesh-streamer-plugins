@@ -135,7 +135,7 @@
       "id": "AnimeDekhoProvider",
       "name": "AnimeDekhoProvider",
       "internalName": "AnimeDekhoProvider",
-      "version": 80,
+      "version": 81,
       "pluginClass": "com.phisher98.AnimeDekhoPlugin",
       "authors": [
         "Yogesh",
@@ -165,6 +165,7 @@
         "animedekho.tv",
         "animeworld.site",
         "animezia.cloud",
+        "api.ani.zip",
         "api.gofile.io",
         "api.tmdb.org",
         "as-cdn21.top",
@@ -183,6 +184,7 @@
         "ghbrisk.com",
         "gofile.io",
         "goflix.sbs",
+        "graphql.anilist.co",
         "hdstream4u.com",
         "hglink.to",
         "hindisubanime.co",
@@ -210,13 +212,16 @@
         "wishfast.top",
         "www.dailymotion.com",
         "www.febbox.com",
+        "www.youtube.com",
         "z.awstream.net"
       ],
       "apiEndpoints": [
-        "https://enc-dec.app/api/dec-abyss"
+        "https://api.tmdb.org/3/search/",
+        "https://enc-dec.app/api/dec-abyss",
+        "https://graphql.anilist.co"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AnimeDekhoProvider.cs3",
-      "fileSize": 360279,
+      "fileSize": 398738,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -330,7 +335,7 @@
       "id": "AnimeWorldIndia",
       "name": "AnimeWorldIndia",
       "internalName": "AnimeWorldIndia",
-      "version": 14,
+      "version": 17,
       "pluginClass": "com.laddu100.animeworldindia.AnimeWorldPlugin",
       "authors": [
         "raghav"
@@ -353,7 +358,7 @@
       ],
       "apiEndpoints": [],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AnimeWorldIndia.cs3",
-      "fileSize": 70329,
+      "fileSize": 70859,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -976,7 +981,7 @@
       "id": "EliteStreams",
       "name": "EliteStreams",
       "internalName": "EliteStreams",
-      "version": 12,
+      "version": 15,
       "pluginClass": "com.elitestreams.EliteStreamsPlugin",
       "authors": [
         "KSHITIJ8473"
@@ -1000,7 +1005,7 @@
       ],
       "apiEndpoints": [],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/EliteStreams.cs3",
-      "fileSize": 63240,
+      "fileSize": 63735,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -2254,7 +2259,7 @@
       "id": "StreamPlay",
       "name": "StreamPlay",
       "internalName": "StreamPlay",
-      "version": 780,
+      "version": 782,
       "pluginClass": "com.phisher98.StreamPlayPlugin",
       "authors": [
         "Yogesh",
@@ -2320,6 +2325,7 @@
         "api.ani.zip",
         "api.anilight.live",
         "api.asiaflix.net",
+        "api.cyneva.space",
         "api.enma.lol",
         "api.framextv.app",
         "api.gofile.io",
@@ -2366,6 +2372,7 @@
         "cno.to",
         "comedyshow.to",
         "core.vidzee.wtf",
+        "cyneva.space",
         "dash.hls.lol",
         "data.vidsrc.sh",
         "dlions.pro",
@@ -2380,6 +2387,7 @@
         "e14.extraflix.mobi",
         "edge.catflix.mov",
         "embed.settlar.io",
+        "embed.vidrift.net",
         "embedrise.com",
         "embedwish.com",
         "embtaku.pro",
@@ -2436,6 +2444,7 @@
         "kaa.lt",
         "kisskh.is",
         "kitsu.io",
+        "koianime.lol",
         "krakenfiles.com",
         "kumi.uns.wtf",
         "kwik.cx",
@@ -2444,6 +2453,7 @@
         "link.xdmovies.wtf",
         "lmscript.xyz",
         "luluvdo.com",
+        "m1.multimovies.courses",
         "m1xdrop.net",
         "m4uhd.vip",
         "m4uplay.quest",
@@ -2451,6 +2461,7 @@
         "mapple.fun",
         "maxfinishseveral.com",
         "megacloud.bloggy.click",
+        "megadown.zen-bu.cc",
         "megap.norami.top",
         "megaplay.buzz",
         "mewcdn.online",
@@ -2561,12 +2572,14 @@
         "www.",
         "www.2embed.cc",
         "www.aninami.site",
+        "www.anivault.co",
         "www.dailymotion.com",
         "www.enma.lol",
         "www.febbox.com",
         "www.febcloud.com",
         "www.moviezwap.boo",
         "www.mxplayer.in",
+        "www.rivestream.app",
         "www.showbox.media",
         "www.tokyoinsider.com",
         "www.vidy.st",
@@ -2574,6 +2587,7 @@
         "www.youtube.com",
         "yip.su",
         "youtu-chan.com",
+        "zen-bu.cc",
         "zencloudz.cc",
         "zokoanime.video"
       ],
@@ -2590,7 +2604,7 @@
         "https://flixcloud.cc/api/m3u8/"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/StreamPlay.cs3",
-      "fileSize": 2596967,
+      "fileSize": 2687001,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
