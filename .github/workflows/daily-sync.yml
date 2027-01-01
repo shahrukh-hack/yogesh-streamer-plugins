@@ -23,6 +23,9 @@ jobs:
         with:
           node-version: 20
 
+      - name: Run Live Health Check
+        run: node health-check.js
+
       - name: Run Plugin Sync Engine
         run: node sync-plugins.js
 

@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const https = require('https');
 const crypto = require('crypto');
+const { execFileSync, execSync } = require('child_process');
 
 // Configuration: Upstream Repositories
 const UPSTREAM_SOURCES = [
@@ -49,8 +50,73 @@ const UPSTREAM_SOURCES = [
         name: 'Eclipsia',
         baseUrl: 'https://cs.eclipsia.dpdns.org',
         manifestUrl: 'https://cs.eclipsia.dpdns.org/plugins.json'
+    },
+    {
+        name: 'Sushan64 (NetMirror-Extension)',
+        baseUrl: 'https://raw.githubusercontent.com/Sushan64/NetMirror-Extension/builds',
+        manifestUrl: 'https://raw.githubusercontent.com/Sushan64/NetMirror-Extension/builds/plugins.json'
     }
 ];
+
+// Ordered failover chains: sync picks the first healthy candidate (status != 0 and live probe != failed).
+// If a primary source goes down, sync automatically fails over to the next healthy source and
+// monotonically bumps the version so CloudStream / Yogesh Streamer auto-updates without reinstall.
+const FAILOVER_CHAINS = {
+    'CastleTvProvider': [
+        { source: 'FlixVerse (senkuboy0-cyber)', names: ['CastleTv', 'CastleTvProvider'], probeKey: 'castle:flixverse' },
+        { source: 'NivinCNC (CNCVerse)', names: ['CastleTvProvider'], probeKey: 'castle:nivincnc' }
+    ],
+    'Netmirror': [
+        { source: 'Eclipsia', names: ['NetMirror', 'Netmirror'], probeKey: 'netmirror:eclipsia' },
+        { source: 'Sushan64 (NetMirror-Extension)', names: ['Netmirror', 'NetMirror'], probeKey: 'netmirror:sushan64' },
+        { source: 'NivinCNC (CNCVerse)', names: ['CNC Verse', 'CNCVerse', 'Netmirror'], probeKey: 'netmirror:nivincnc' }
+    ],
+    'MovieBoxProvider': [
+        { source: 'NivinCNC (CNCVerse)', names: ['MovieBoxProvider'] },
+        { source: 'FlixVerse (senkuboy0-cyber)', names: ['MovieBox'] }
+    ],
+    'EinthusanProvider': [
+        { source: 'NivinCNC (CNCVerse)', names: ['EinthusanProvider'] },
+        { source: 'FlixVerse (senkuboy0-cyber)', names: ['Einthusan'] }
+    ],
+    'MLSBDProvider': [
+        { source: 'NivinCNC (CNCVerse)', names: ['MLSBDProvider'] },
+        { source: 'FlixVerse (senkuboy0-cyber)', names: ['Mlsbd'] }
+    ],
+    'MovieLinkBDProvider': [
+        { source: 'NivinCNC (CNCVerse)', names: ['MovieLinkBDProvider'] },
+        { source: 'FlixVerse (senkuboy0-cyber)', names: ['MovieLinkBD'] }
+    ],
+    'HDhub4u': [
+        { source: 'phisher98 (PhisherRepo)', names: ['HDhub4u'] },
+        { source: 'FlixVerse (senkuboy0-cyber)', names: ['HDHub4u'] }
+    ],
+    'FourKHDHub': [
+        { source: 'phisher98 (PhisherRepo)', names: ['FourKHDHub'] },
+        { source: 'FlixVerse (senkuboy0-cyber)', names: ['FourKHDHub'] }
+    ],
+    'MoviesDrive': [
+        { source: 'phisher98 (PhisherRepo)', names: ['MoviesDrive'] },
+        { source: 'FlixVerse (senkuboy0-cyber)', names: ['MoviesDrive'] }
+    ],
+    // Pinned standalone backup plugins
+    'Eclipsia': [{ source: 'Eclipsia', names: ['Eclipsia'] }],
+    'EclipsiaAnime': [{ source: 'Eclipsia', names: ['EclipsiaAnime'] }],
+    'LiveSports': [{ source: 'Eclipsia', names: ['LiveSports'] }],
+    'AniVortex': [{ source: 'FlixVerse (senkuboy0-cyber)', names: ['AniVortex'] }],
+    'PvrPlay': [{ source: 'FlixVerse (senkuboy0-cyber)', names: ['PvrPlay'] }],
+    'Movies4u': [{ source: 'FlixVerse (senkuboy0-cyber)', names: ['Movies4u'] }]
+};
+
+// Minimum effective versions so existing users on older high-numbered upstream builds auto-update seamlessly
+const MIN_EFFECTIVE_VERSION = {
+    'Netmirror': 119
+};
+
+const ALIAS_MAP = {
+    'Netmirror': ['NetMirror', 'Netmirror', 'CNC Verse', 'CNCVerse'],
+    'CastleTvProvider': ['CastleTv', 'CastleTvProvider']
+};
 
 const LOCAL_REPO_URL = 'https://github.com/shahrukh-hack/yogesh-streamer-plugins';
 const LOCAL_RAW_BASE = 'https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds';
@@ -99,27 +165,161 @@ function sha256(buf) {
     return 'sha256-' + crypto.createHash('sha256').update(buf).digest('hex');
 }
 
+function patchCs3ManifestVersion(cs3Path, targetVersion) {
+    const pyScript = `
+import sys, zipfile, json, os
+cs3_path = sys.argv[1]
+target_ver = int(sys.argv[2])
+entries = []
+changed = False
+with zipfile.ZipFile(cs3_path, 'r') as zin:
+    for info in zin.infolist():
+        data = zin.read(info.filename)
+        if info.filename == 'manifest.json':
+            mf = json.loads(data.decode('utf-8'))
+            if mf.get('version') != target_ver:
+                mf['version'] = target_ver
+                data = json.dumps(mf, separators=(',', ':')).encode('utf-8')
+                changed = True
+        entries.append((info, data))
+if changed:
+    tmp = cs3_path + '.ver.tmp'
+    with zipfile.ZipFile(tmp, 'w', compression=zipfile.ZIP_DEFLATED) as zout:
+        for info, data in entries:
+            zout.writestr(info, data)
+    os.replace(tmp, cs3_path)
+`;
+    execFileSync('python3', ['-c', pyScript, cs3Path, String(targetVersion)], { stdio: 'pipe' });
+}
+
+function loadJsonSafe(filePath, fallback) {
+    if (!fs.existsSync(filePath)) return fallback;
+    try {
+        return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+    } catch (_) {
+        return fallback;
+    }
+}
+
+function findPluginInList(list, lookupNames) {
+    const lowered = lookupNames.map((n) => n.toLowerCase());
+    return list.find(
+        (u) =>
+            (u.internalName && lowered.includes(u.internalName.toLowerCase())) ||
+            (u.name && lowered.includes(u.name.toLowerCase()))
+    );
+}
+
+function selectBestCandidate(local, upstreamsByName, upstreams, sourceProbes) {
+    const chain = FAILOVER_CHAINS[local.internalName];
+    if (chain && chain.length > 0) {
+        let firstAvailable = null;
+        let failedReasons = [];
+
+        for (let i = 0; i < chain.length; i++) {
+            const step = chain[i];
+            const entry = upstreamsByName.get(step.source);
+            if (!entry) {
+                failedReasons.push(`${step.source}: manifest unreachable`);
+                continue;
+            }
+            const match = findPluginInList(entry.list, step.names);
+            if (!match) {
+                failedReasons.push(`${step.source}: plugin not found`);
+                continue;
+            }
+            if (!firstAvailable) {
+                firstAvailable = { candidate: match, source: entry.source, tier: i, degraded: false };
+            }
+
+            const statusDown = match.status === 0;
+            const probe = step.probeKey ? sourceProbes[step.probeKey] : null;
+            const probeFailed = probe && probe.ok === false;
+
+            if (!statusDown && !probeFailed) {
+                return {
+                    candidate: match,
+                    source: entry.source,
+                    isFailover: i > 0,
+                    failoverReason: i > 0 ? failedReasons.join('; ') : null,
+                    allFailed: false
+                };
+            }
+
+            if (statusDown) failedReasons.push(`${step.source}: upstream status=0`);
+            if (probeFailed) failedReasons.push(`${step.source}: probe failed (${probe.reason})`);
+        }
+
+        // All sources in chain failed; keep first available so plugin isn't dropped
+        if (firstAvailable) {
+            return {
+                candidate: firstAvailable.candidate,
+                source: firstAvailable.source,
+                isFailover: false,
+                failoverReason: `ALL sources failed (${failedReasons.join('; ')})`,
+                allFailed: true
+            };
+        }
+    }
+
+    // Default behavior for non-chained plugins: highest version across all non-backup upstreams
+    const lookupNames = [
+        (local.internalName || '').toLowerCase(),
+        (local.name || '').toLowerCase(),
+        ...((ALIAS_MAP[local.internalName] || []).map((a) => a.toLowerCase())),
+        ...((ALIAS_MAP[local.name] || []).map((a) => a.toLowerCase()))
+    ].filter(Boolean);
+
+    let bestCandidate = null;
+    let bestSource = null;
+    for (const { source, list } of upstreams) {
+        const match = findPluginInList(list, lookupNames);
+        if (match) {
+            if (!bestCandidate || match.version > bestCandidate.version) {
+                bestCandidate = match;
+                bestSource = source;
+            }
+        }
+    }
+
+    if (!bestCandidate) return null;
+    return { candidate: bestCandidate, source: bestSource, isFailover: false, failoverReason: null, allFailed: false };
+}
+
 async function main() {
     console.log('====================================================');
-    console.log('   🚀 Yogesh Streamer Plugin Sync Engine');
+    console.log('   🚀 Yogesh Streamer Auto-Failover Sync Engine');
     console.log('====================================================\n');
 
     const localManifestPath = path.join(__dirname, 'plugins.json');
+    const syncStatePath = path.join(__dirname, 'sync-state.json');
+    const healthPath = path.join(__dirname, 'health.json');
+
     if (!fs.existsSync(localManifestPath)) {
         console.error('Error: plugins.json not found in current directory.');
         process.exit(1);
     }
 
     const localPlugins = JSON.parse(fs.readFileSync(localManifestPath, 'utf8'));
+    const syncState = loadJsonSafe(syncStatePath, {});
+    const healthReport = loadJsonSafe(healthPath, { sourceProbes: {} });
+    const sourceProbes = healthReport.sourceProbes || {};
+
     console.log(`📦 Loaded ${localPlugins.length} local plugins from plugins.json`);
+    if (Object.keys(sourceProbes).length > 0) {
+        console.log(`🩺 Loaded ${Object.keys(sourceProbes).length} live source probes from health.json`);
+    }
 
     // Fetch all upstream manifests
     const upstreams = [];
+    const upstreamsByName = new Map();
     for (const source of UPSTREAM_SOURCES) {
         process.stdout.write(`🌐 Fetching manifest from ${source.name}... `);
         try {
             const list = await fetchJson(source.manifestUrl);
-            upstreams.push({ source, list });
+            const entry = { source, list };
+            upstreams.push(entry);
+            upstreamsByName.set(source.name, entry);
             console.log(`OK (${list.length} plugins)`);
         } catch (e) {
             console.log(`FAILED (${e.message})`);
@@ -129,150 +329,192 @@ async function main() {
 
     let updatedCount = 0;
     let statusUpdatedCount = 0;
+    let stateDirty = false;
     const updateLog = [];
 
-    const ALIAS_MAP = {
-        'Netmirror': ['NetMirror', 'Netmirror', 'CNC Verse', 'CNCVerse'],
-        'CastleTvProvider': ['CastleTv', 'CastleTvProvider'],
-    };
-
-    // Pin specific plugins to preferred upstream sources that carry working fixes
-    const PINNED_SOURCES = {
-        'CastleTvProvider': 'FlixVerse (senkuboy0-cyber)',
-        'Netmirror': 'Eclipsia',
-        'Eclipsia': 'Eclipsia',
-        'EclipsiaAnime': 'Eclipsia',
-        'LiveSports': 'Eclipsia',
-        'AniVortex': 'FlixVerse (senkuboy0-cyber)',
-        'PvrPlay': 'FlixVerse (senkuboy0-cyber)',
-        'Movies4u': 'FlixVerse (senkuboy0-cyber)',
-    };
-
     for (const local of localPlugins) {
-        // Find best match in upstream sources
-        let bestCandidate = null;
-        let bestSource = null;
+        const picked = selectBestCandidate(local, upstreamsByName, upstreams, sourceProbes);
+        if (!picked) continue;
 
-        const lookupNames = [
-            (local.internalName || '').toLowerCase(),
-            (local.name || '').toLowerCase(),
-            ...((ALIAS_MAP[local.internalName] || []).map(a => a.toLowerCase())),
-            ...((ALIAS_MAP[local.name] || []).map(a => a.toLowerCase()))
-        ];
+        const { candidate: bestCandidate, source: bestSource, isFailover, failoverReason, allFailed } = picked;
+        const fileName = path.basename(local.url || `${local.internalName}.cs3`);
+        const cs3Path = path.join(__dirname, fileName);
+        const fileExists = fs.existsSync(cs3Path);
+        const prev = syncState[local.internalName] || null;
+        const minEffVer = MIN_EFFECTIVE_VERSION[local.internalName] || 0;
 
-        const pinnedSourceName = PINNED_SOURCES[local.internalName];
-        const candidateUpstreams = pinnedSourceName
-            ? upstreams.filter(({ source }) => source.name === pinnedSourceName)
-            : upstreams;
-        const searchPool = candidateUpstreams.length > 0 ? candidateUpstreams : upstreams;
+        // Determine whether we actually need to download/re-patch this plugin
+        const sourceSwitched = prev ? prev.source !== bestSource.name : false;
+        const upstreamChanged = prev
+            ? bestCandidate.version !== prev.upstreamVersion ||
+              (bestCandidate.fileHash && prev.upstreamHash && bestCandidate.fileHash !== prev.upstreamHash)
+            : (bestCandidate.version > local.version || Boolean(FAILOVER_CHAINS[local.internalName] && bestCandidate.version !== local.version));
+        const needsVersionFloor = local.version < minEffVer;
 
-        for (const { source, list } of searchPool) {
-            const match = list.find(u =>
-                (u.internalName && lookupNames.includes(u.internalName.toLowerCase())) ||
-                (u.name && lookupNames.includes(u.name.toLowerCase()))
-            );
-            if (match) {
-                if (!bestCandidate || match.version > bestCandidate.version) {
-                    bestCandidate = match;
-                    bestSource = source;
-                }
-            }
-        }
+        const needsDownload = !fileExists || sourceSwitched || upstreamChanged;
 
-        if (!bestCandidate) {
-            continue;
-        }
-
-        const isPinned = Boolean(pinnedSourceName && bestSource && bestSource.name === pinnedSourceName);
-        const isNewer = bestCandidate.version > local.version;
-        const isPinnedSwitch = isPinned && (bestCandidate.version !== local.version || bestCandidate.fileHash !== local.fileHash);
-        const isHashChanged = bestCandidate.version === local.version && bestCandidate.fileHash !== local.fileHash;
-
-        if (isNewer || isPinnedSwitch || isHashChanged) {
-            const fileName = path.basename(local.url || `${local.internalName}.cs3`);
+        if (needsDownload) {
             const downloadUrl = bestCandidate.url.startsWith('http')
                 ? bestCandidate.url
                 : `${bestSource.baseUrl}/${fileName}`;
 
-            process.stdout.write(`⬇️  Updating [${local.name}] (v${local.version} -> v${bestCandidate.version}) from ${bestSource.name}... `);
+            const targetVersion = Math.max(
+                bestCandidate.version,
+                minEffVer,
+                (sourceSwitched || upstreamChanged) && bestCandidate.version <= local.version
+                    ? (local.version || 0) + 1
+                    : bestCandidate.version
+            );
+
+            const tag = isFailover ? `⚡ FAILOVER (${failoverReason})` : '⬇️ ';
+            process.stdout.write(
+                `${tag} Updating [${local.name}] (v${local.version} -> v${targetVersion}, upstream v${bestCandidate.version}) from ${bestSource.name}... `
+            );
 
             try {
                 const bin = await downloadBinary(downloadUrl);
-                const newHash = sha256(bin);
+                fs.writeFileSync(cs3Path, bin);
 
-                // Write binary
-                fs.writeFileSync(path.join(__dirname, fileName), bin);
+                if (targetVersion !== bestCandidate.version) {
+                    patchCs3ManifestVersion(cs3Path, targetVersion);
+                }
 
-                // Update manifest entry
+                const finalBuf = fs.readFileSync(cs3Path);
+                const newHash = sha256(finalBuf);
+
                 const oldVer = local.version;
-                local.version = bestCandidate.version;
+                local.version = targetVersion;
                 local.fileHash = newHash;
-                local.fileSize = bin.length;
+                local.fileSize = finalBuf.length;
                 local.repositoryUrl = LOCAL_REPO_URL;
                 local.url = `${LOCAL_RAW_BASE}/${fileName}`;
-                if (typeof bestCandidate.status === 'number') {
-                    local.status = bestCandidate.status;
-                }
+                local.status = allFailed ? 0 : (typeof bestCandidate.status === 'number' ? bestCandidate.status : 1);
                 if (bestCandidate.description) {
                     local.description = bestCandidate.description;
                 }
 
+                syncState[local.internalName] = {
+                    source: bestSource.name,
+                    upstreamVersion: bestCandidate.version,
+                    upstreamHash: bestCandidate.fileHash || sha256(bin),
+                    effectiveVersion: targetVersion,
+                    failover: isFailover,
+                    updatedAt: new Date().toISOString()
+                };
+                stateDirty = true;
                 updatedCount++;
-                console.log(`DONE (${(bin.length / 1024).toFixed(1)} KB)`);
+                console.log(`DONE (${(finalBuf.length / 1024).toFixed(1)} KB)`);
 
                 updateLog.push({
                     name: local.name,
                     fileName,
                     oldVer,
-                    newVer: local.version,
+                    newVer: targetVersion,
+                    upstreamVer: bestCandidate.version,
                     source: bestSource.name,
-                    size: bin.length
+                    failover: isFailover,
+                    size: finalBuf.length
                 });
 
-                // Also check if this is a bundled plugin for the main app
                 const bundledDest = path.join(BUNDLED_ASSETS_DIR, fileName);
                 if (fs.existsSync(bundledDest)) {
-                    fs.writeFileSync(bundledDest, bin);
+                    fs.writeFileSync(bundledDest, finalBuf);
                     console.log(`   └─> Synced to app bundled assets: ${fileName}`);
                 }
             } catch (err) {
                 console.log(`ERROR (${err.message})`);
             }
-        } else if (typeof bestCandidate.status === 'number' && local.status !== bestCandidate.status) {
-            console.log(`🔄 Syncing status for [${local.name}]: ${local.status} -> ${bestCandidate.status} [${bestSource.name}]`);
-            local.status = bestCandidate.status;
-            statusUpdatedCount++;
+        } else if (needsVersionFloor) {
+            // Bump local manifest.json + plugins.json monotonically so users on older higher versions auto-update
+            const oldVer = local.version;
+            patchCs3ManifestVersion(cs3Path, minEffVer);
+            const finalBuf = fs.readFileSync(cs3Path);
+            local.version = minEffVer;
+            local.fileHash = sha256(finalBuf);
+            local.fileSize = finalBuf.length;
+            syncState[local.internalName] = {
+                source: bestSource.name,
+                upstreamVersion: bestCandidate.version,
+                upstreamHash: bestCandidate.fileHash || '',
+                effectiveVersion: minEffVer,
+                failover: isFailover,
+                updatedAt: new Date().toISOString()
+            };
+            stateDirty = true;
+            updatedCount++;
+            console.log(`⬆️  Monotonic version bump for [${local.name}]: v${oldVer} -> v${minEffVer} (upstream ${bestSource.name} v${bestCandidate.version})`);
+            updateLog.push({
+                name: local.name,
+                fileName,
+                oldVer,
+                newVer: minEffVer,
+                upstreamVer: bestCandidate.version,
+                source: bestSource.name,
+                failover: false,
+                size: finalBuf.length
+            });
+        } else {
+            // Seed sync-state.json on first run without needlessly re-downloading unchanged binaries
+            if (!prev) {
+                syncState[local.internalName] = {
+                    source: bestSource.name,
+                    upstreamVersion: bestCandidate.version,
+                    upstreamHash: bestCandidate.fileHash || '',
+                    effectiveVersion: local.version,
+                    failover: isFailover,
+                    updatedAt: new Date().toISOString()
+                };
+                stateDirty = true;
+            }
+
+            const desiredStatus = allFailed
+                ? 0
+                : (typeof bestCandidate.status === 'number' ? bestCandidate.status : local.status);
+            if (typeof desiredStatus === 'number' && local.status !== desiredStatus) {
+                console.log(`🔄 Syncing status for [${local.name}]: ${local.status} -> ${desiredStatus} [${bestSource.name}]`);
+                local.status = desiredStatus;
+                statusUpdatedCount++;
+            }
         }
     }
 
     console.log('\n====================================================');
+    if (stateDirty) {
+        fs.writeFileSync(syncStatePath, JSON.stringify(syncState, null, 2));
+    }
+
     if (updatedCount > 0 || statusUpdatedCount > 0) {
-        // Save updated plugins.json
         fs.writeFileSync(localManifestPath, JSON.stringify(localPlugins, null, 4));
         console.log(`✅ Successfully updated ${updatedCount} plugin(s) and ${statusUpdatedCount} status field(s) in plugins.json!`);
 
         if (updateLog.length > 0) {
             console.log('\n📋 Summary of Updates:');
-            updateLog.forEach(u => {
-                console.log(` • ${u.name.padEnd(25)} v${u.oldVer} -> v${u.newVer}  (${(u.size/1024).toFixed(1)} KB)  [${u.source}]`);
+            updateLog.forEach((u) => {
+                const fo = u.failover ? ' [FAILOVER]' : '';
+                console.log(
+                    ` • ${u.name.padEnd(28)} v${u.oldVer} -> v${u.newVer} (up v${u.upstreamVer})  (${(u.size / 1024).toFixed(1)} KB)  [${u.source}]${fo}`
+                );
             });
         }
+
+        // Run neutralizer & CS3 -> JSON catalog generation only when plugins changed
+        try {
+            console.log('\n🛡️ Running automated bytecode neutralizer on downloaded plugins...');
+            execSync('python3 neutralize_all_plugins.py || python neutralize_all_plugins.py', { stdio: 'inherit', cwd: __dirname });
+            console.log('🔄 Triggering automated CS3 -> JSON reverse-engineering...');
+            execSync('python3 export_plugins_json.py || python export_plugins_json.py', { stdio: 'inherit', cwd: __dirname });
+            execSync('python3 generate_scrapers_json.py || python generate_scrapers_json.py', { stdio: 'inherit', cwd: __dirname });
+        } catch (err) {
+            console.log('⚠️ Failed to run post-processing scripts:', err.message);
+        }
     } else {
-        console.log('✨ All plugins are already up-to-date with upstream!');
-    }
-    // Automatically trigger automated bytecode neutralizer and CS3 to JSON reverse-engineering
-    try {
-        console.log('🛡️ Running automated bytecode neutralizer on all downloaded plugins...');
-        const { execSync } = require('child_process');
-        execSync('python3 neutralize_all_plugins.py || python neutralize_all_plugins.py', { stdio: 'inherit', cwd: __dirname });
-        console.log('🔄 Triggering automated CS3 -> JSON reverse-engineering...');
-        execSync('python3 export_plugins_json.py || python export_plugins_json.py', { stdio: 'inherit', cwd: __dirname });
-        execSync('python3 generate_scrapers_json.py || python generate_scrapers_json.py', { stdio: 'inherit', cwd: __dirname });
-    } catch(err) {
-        console.log('⚠️ Failed to run post-processing scripts:', err.message);
+        console.log('✨ All plugins are already up-to-date and healthy!');
     }
 
     console.log('====================================================\n');
 }
 
-main().catch(console.error);
+main().catch((err) => {
+    console.error(err);
+    process.exit(1);
+});

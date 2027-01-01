@@ -1965,7 +1965,7 @@
       "id": "Netmirror",
       "name": "NetMirror",
       "internalName": "Netmirror",
-      "version": 14,
+      "version": 119,
       "pluginClass": "com.soryn.SorynPlugin",
       "authors": [
         "Yogesh"

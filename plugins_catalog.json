@@ -640,7 +640,7 @@
     "id": "Netmirror",
     "name": "Netmirror (Netflix/Prime/Hotstar)",
     "internalName": "Netmirror",
-    "version": 14,
+    "version": 119,
     "types": [
       "Movie",
       "TvSeries"
@@ -652,7 +652,7 @@
     "manifest": {
       "pluginClassName": "com.soryn.SorynPlugin",
       "name": "NetMirror",
-      "version": 14,
+      "version": 119,
       "requiresResources": true
     },
     "discoveredEndpoints": [
@@ -660,7 +660,7 @@
       "https://coinsend.to"
     ],
     "pluginClassName": "com.soryn.SorynPlugin",
-    "manifestVersion": 14
+    "manifestVersion": 119
   },
   {
     "id": "M3UPlaylistPlayerProvider",
