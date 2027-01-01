@@ -135,7 +135,7 @@
       "id": "AnimeDekhoProvider",
       "name": "AnimeDekhoProvider",
       "internalName": "AnimeDekhoProvider",
-      "version": 81,
+      "version": 82,
       "pluginClass": "com.phisher98.AnimeDekhoPlugin",
       "authors": [
         "Yogesh",
@@ -221,7 +221,7 @@
         "https://graphql.anilist.co"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AnimeDekhoProvider.cs3",
-      "fileSize": 398738,
+      "fileSize": 403347,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -1012,7 +1012,7 @@
       "id": "FourKHDHub",
       "name": "FourKHDHub",
       "internalName": "FourKHDHub",
-      "version": 53,
+      "version": 54,
       "pluginClass": "com.fourKHDHub.FourKHDHubProvider",
       "authors": [
         "Yogesh",
@@ -1080,7 +1080,7 @@
         "https://enc-dec.app/api/dec-abyss"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/FourKHDHub.cs3",
-      "fileSize": 299132,
+      "fileSize": 304254,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -1154,7 +1154,7 @@
       "id": "HDhub4u",
       "name": "HDhub4u",
       "internalName": "HDhub4u",
-      "version": 69,
+      "version": 70,
       "pluginClass": "com.hdhub4u.HDhub4uPlugin",
       "authors": [
         "Yogesh"
@@ -1222,7 +1222,7 @@
         "https://enc-dec.app/api/dec-abyss"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/HDhub4u.cs3",
-      "fileSize": 315752,
+      "fileSize": 319943,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -1571,7 +1571,7 @@
       "id": "MoviesDrive",
       "name": "MoviesDrive",
       "internalName": "MoviesDrive",
-      "version": 44,
+      "version": 46,
       "pluginClass": "com.phisher98.moviesdrive.MoviesDrive",
       "authors": [
         "Yogesh",
@@ -1641,14 +1641,14 @@
         "https://enc-dec.app/api/dec-abyss"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/MoviesDrive.cs3",
-      "fileSize": 303431,
+      "fileSize": 309332,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
       "id": "Moviesmod",
       "name": "Moviesmod",
       "internalName": "Moviesmod",
-      "version": 45,
+      "version": 47,
       "pluginClass": "com.phisher98.moviesmod.Moviesmod",
       "authors": [
         "megix"
@@ -1717,7 +1717,7 @@
         "https://enc-dec.app/api/dec-abyss"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Moviesmod.cs3",
-      "fileSize": 315381,
+      "fileSize": 320035,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -2259,7 +2259,7 @@
       "id": "StreamPlay",
       "name": "StreamPlay",
       "internalName": "StreamPlay",
-      "version": 782,
+      "version": 785,
       "pluginClass": "com.phisher98.StreamPlayPlugin",
       "authors": [
         "Yogesh",
@@ -2303,6 +2303,7 @@
         "allmovieland.io",
         "ani.pm",
         "anidap.lol",
+        "anidream.to",
         "anikage.cc",
         "anikototv.bz",
         "anilight.live",
@@ -2486,6 +2487,7 @@
         "new5.cinecloud.site",
         "nextgencloudfabric.com",
         "nuvorel.top",
+        "officialmoviebox.com",
         "og.bakayaro.live",
         "omg10.com",
         "only-apis.com",
@@ -2540,6 +2542,7 @@
         "tellygossips.net",
         "tga-hd.api.hashhackers.com",
         "theemoviedb.hexa.su",
+        "tv.aoneroom.com",
         "tv.idlixofficial.co",
         "uploadever.in",
         "uqloads.xyz",
@@ -2604,7 +2607,7 @@
         "https://flixcloud.cc/api/m3u8/"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/StreamPlay.cs3",
-      "fileSize": 2687001,
+      "fileSize": 2719047,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -2799,7 +2802,7 @@
       "id": "UHDmoviesProvider",
       "name": "UHDmoviesProvider",
       "internalName": "UHDmoviesProvider",
-      "version": 57,
+      "version": 58,
       "pluginClass": "com.phisher98.UHDmoviesProviderPlugin",
       "authors": [
         "Yogesh"
@@ -2870,14 +2873,14 @@
         "https://enc-dec.app/api/dec-abyss"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/UHDmoviesProvider.cs3",
-      "fileSize": 297035,
+      "fileSize": 302339,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
       "id": "VegaMovies",
       "name": "VegaMovies",
       "internalName": "VegaMovies",
-      "version": 94,
+      "version": 96,
       "pluginClass": "com.phisher98.vegamovies.VegaMovies",
       "authors": [
         "Yogesh"
@@ -2948,7 +2951,7 @@
         "https://enc-dec.app/api/dec-abyss"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/VegaMovies.cs3",
-      "fileSize": 327023,
+      "fileSize": 332621,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
