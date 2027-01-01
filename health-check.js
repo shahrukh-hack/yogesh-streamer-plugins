@@ -349,6 +349,34 @@ async function probeNetmirrorNivinCNC() {
     return { ok: true, reason: `check.php -> ${origin}/mobile/home HTTP 200` };
 }
 
+async function probeAnimeWorldRaghav() {
+    const cfg = await httpRequest('https://raw.githubusercontent.com/KSHITIJ8473/plugin-domains/main/domains.json');
+    if (cfg.status !== 200) return { ok: false, reason: `domains.json HTTP ${cfg.status}` };
+    const domains = JSON.parse(cfg.body);
+    const url = domains.animeworldindia || 'https://watchanimeworld.top';
+    const res = await probeHost(url);
+    if (res.state === 'down') return { ok: false, reason: `${url} (${res.detail})` };
+    return { ok: true, reason: `${url} (${res.detail})` };
+}
+
+async function probeHdoVercel() {
+    const res = await probeHost('https://hdo-cncverse.vercel.app/api/stream?id=550&type=movie');
+    if (res.state === 'down') return { ok: false, reason: res.detail };
+    return { ok: true, reason: res.detail };
+}
+
+async function probeWatch32Api() {
+    const res = await probeHost('https://providers.peestream.in/scrape/source?id=vaplayer&');
+    if (res.state === 'down') return { ok: false, reason: `providers.peestream.in (${res.detail})` };
+    return { ok: true, reason: `providers.peestream.in (${res.detail})` };
+}
+
+async function probeNoirXSite() {
+    const res = await probeHost('https://noirx.me');
+    if (res.state === 'down') return { ok: false, reason: `noirx.me (${res.detail})` };
+    return { ok: true, reason: `noirx.me (${res.detail})` };
+}
+
 async function runSafeProbe(name, fn) {
     const start = Date.now();
     try {
@@ -428,13 +456,17 @@ async function main() {
     console.log('   🩺 Yogesh Streamer Live Health Check Engine');
     console.log('====================================================\n');
 
-    // 1. Run targeted live API probes for failover-enabled critical providers
+    // 1. Run targeted live API probes for failover-enabled & monitored providers
     const probeDefs = [
         ['castle:flixverse', probeCastleFlixVerse],
         ['castle:nivincnc', probeCastleNivinCNC],
         ['netmirror:eclipsia', probeNetmirrorEclipsia],
         ['netmirror:sushan64', probeNetmirrorSushan64],
-        ['netmirror:nivincnc', probeNetmirrorNivinCNC]
+        ['netmirror:nivincnc', probeNetmirrorNivinCNC],
+        ['animeworld:raghav', probeAnimeWorldRaghav],
+        ['hdo:vercel', probeHdoVercel],
+        ['watch32:peestream', probeWatch32Api],
+        ['noirx:site', probeNoirXSite]
     ];
 
     const sourceProbes = {};
@@ -509,6 +541,23 @@ async function main() {
                 detail: sourceProbes['netmirror:eclipsia'].ok
                     ? `Eclipsia OK (${sourceProbes['netmirror:eclipsia'].reason})`
                     : `Eclipsia FAIL: ${sourceProbes['netmirror:eclipsia'].reason}`
+            };
+            continue;
+        }
+
+        const directProbeMap = {
+            'HDOProvider': 'hdo:vercel',
+            'Watch32': 'watch32:peestream',
+            'NoirX': 'noirx:site'
+        };
+        if (directProbeMap[iname]) {
+            const pr = sourceProbes[directProbeMap[iname]];
+            const state = pr && pr.ok ? 'healthy' : 'down';
+            counts[state]++;
+            pluginHealth[iname] = {
+                state,
+                manifestStatus: p.status,
+                detail: pr ? pr.reason : 'Probe unavailable'
             };
             continue;
         }

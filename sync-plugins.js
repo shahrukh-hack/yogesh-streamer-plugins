@@ -99,6 +99,14 @@ const FAILOVER_CHAINS = {
         { source: 'phisher98 (PhisherRepo)', names: ['MoviesDrive'] },
         { source: 'FlixVerse (senkuboy0-cyber)', names: ['MoviesDrive'] }
     ],
+    'AnimeWorldIndia': [
+        { source: 'Raghav (KSHITIJ8473)', names: ['AnimeWorldIndia'], probeKey: 'animeworld:raghav' },
+        { source: 'FlixVerse (senkuboy0-cyber)', names: ['AniVortex'] }
+    ],
+    // Monitored single-source providers (auto-mark status=0 if live probe fails, auto-restore when back online)
+    'HDOProvider': [{ source: 'NivinCNC (CNCVerse)', names: ['HDOProvider'], probeKey: 'hdo:vercel' }],
+    'Watch32': [{ source: 'NivinCNC (CNCVerse)', names: ['Watch32'], probeKey: 'watch32:peestream' }],
+    'NoirX': [{ source: 'AllForU (RVRBEAST76)', names: ['NoirX'], probeKey: 'noirx:site' }],
     // Pinned standalone backup plugins
     'Eclipsia': [{ source: 'Eclipsia', names: ['Eclipsia'] }],
     'EclipsiaAnime': [{ source: 'Eclipsia', names: ['EclipsiaAnime'] }],

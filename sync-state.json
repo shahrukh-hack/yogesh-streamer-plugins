@@ -288,12 +288,12 @@
     "updatedAt": "2027-01-01T22:43:48.740Z"
   },
   "AnimeWorldIndia": {
-    "source": "Raghav (KSHITIJ8473)",
-    "upstreamVersion": 17,
-    "upstreamHash": "sha256-0026d5d454e43c9c5fa67896a6a0da0922747c3d0686a2d8a22a6b34503eff7c",
-    "effectiveVersion": 17,
-    "failover": false,
-    "updatedAt": "2027-01-01T22:43:48.740Z"
+    "source": "FlixVerse (senkuboy0-cyber)",
+    "upstreamVersion": 7,
+    "upstreamHash": "sha256-b123fbf0f292e1320727578d1993ac5bd3b2c0534529431abd19a9f8a402dc23",
+    "effectiveVersion": 18,
+    "failover": true,
+    "updatedAt": "2027-01-01T23:07:11.263Z"
   },
   "EliteStreams": {
     "source": "Raghav (KSHITIJ8473)",

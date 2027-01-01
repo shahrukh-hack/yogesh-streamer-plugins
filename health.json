@@ -1,38 +1,58 @@
 {
-  "checkedAt": "2027-01-01T22:45:35.636Z",
+  "checkedAt": "2027-01-01T23:07:10.057Z",
   "totalPlugins": 62,
   "summary": {
     "healthy": 53,
-    "cf_protected": 5,
-    "dynamic": 2,
+    "cf_protected": 4,
+    "dynamic": 1,
     "degraded": 0,
-    "down": 2
+    "down": 4
   },
   "sourceProbes": {
     "castle:flixverse": {
       "ok": true,
       "reason": "Device registered & getVideo2 v2.0.7 returned valid videoUrl",
-      "latencyMs": 1092
+      "latencyMs": 1134
     },
     "castle:nivincnc": {
       "ok": false,
       "reason": "getVideo2 v2.0.1 returned inBlacklist=true",
-      "latencyMs": 837
+      "latencyMs": 1411
     },
     "netmirror:eclipsia": {
       "ok": true,
-      "reason": "NewTV otp+player returned signed HLS stream for id=82072530",
-      "latencyMs": 549
+      "reason": "NewTV otp+player returned signed HLS stream for id=83074116",
+      "latencyMs": 842
     },
     "netmirror:sushan64": {
       "ok": true,
       "reason": "checknewtv -> https://tv.imgcdn.kim returned 27 categories",
-      "latencyMs": 327
+      "latencyMs": 541
     },
     "netmirror:nivincnc": {
       "ok": false,
       "reason": "check.php resolved https://net9000.cc, /mobile/home returned HTTP 404",
-      "latencyMs": 235
+      "latencyMs": 379
+    },
+    "animeworld:raghav": {
+      "ok": false,
+      "reason": "https://watchanimeworld.one/ (DNS_DEAD)",
+      "latencyMs": 310
+    },
+    "hdo:vercel": {
+      "ok": true,
+      "reason": "HTTP 404 (API host reachable)",
+      "latencyMs": 142
+    },
+    "watch32:peestream": {
+      "ok": false,
+      "reason": "providers.peestream.in (CONN_REFUSED)",
+      "latencyMs": 1158
+    },
+    "noirx:site": {
+      "ok": false,
+      "reason": "noirx.me (TIMEOUT)",
+      "latencyMs": 7169
     }
   },
   "plugins": {
@@ -53,7 +73,7 @@
     },
     "CastleTvProvider": {
       "state": "healthy",
-      "manifestStatus": 0,
+      "manifestStatus": 1,
       "detail": "FlixVerse OK (Device registered & getVideo2 v2.0.7 returned valid videoUrl)"
     },
     "CineTvProvider": {
@@ -87,9 +107,9 @@
       "detail": "https://goldenaudiobooks.com (HTTP 200)"
     },
     "HDOProvider": {
-      "state": "dynamic",
+      "state": "healthy",
       "manifestStatus": 0,
-      "detail": "Dynamic/config-driven or multi-source plugin"
+      "detail": "HTTP 404 (API host reachable)"
     },
     "HDrezkaProvider": {
       "state": "healthy",
@@ -172,9 +192,9 @@
       "detail": "https://tamilultra.co.uk (TIMEOUT)"
     },
     "Watch32": {
-      "state": "healthy",
+      "state": "down",
       "manifestStatus": 1,
-      "detail": "https://providers.peestream.in (CONN_REFUSED); https://watch32.bar (HTTP 200)"
+      "detail": "providers.peestream.in (CONN_REFUSED)"
     },
     "XonProvider": {
       "state": "healthy",
@@ -184,7 +204,7 @@
     "Netmirror": {
       "state": "healthy",
       "manifestStatus": 1,
-      "detail": "Eclipsia OK (NewTV otp+player returned signed HLS stream for id=82072530)"
+      "detail": "Eclipsia OK (NewTV otp+player returned signed HLS stream for id=83074116)"
     },
     "Bollyflix": {
       "state": "healthy",
@@ -237,9 +257,9 @@
       "detail": "https://buymeacoffee.com (Cloudflare HTTP 403); https://vorasp.online (HTTP 404 (API host reachable))"
     },
     "NoirX": {
-      "state": "cf_protected",
+      "state": "down",
       "manifestStatus": 1,
-      "detail": "https://buymeacoffee.com (Cloudflare HTTP 403); https://noirx.me (TIMEOUT)"
+      "detail": "noirx.me (TIMEOUT)"
     },
     "Moviesmod": {
       "state": "healthy",
