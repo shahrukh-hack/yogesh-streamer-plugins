@@ -140,6 +140,12 @@ async function main() {
     const PINNED_SOURCES = {
         'CastleTvProvider': 'FlixVerse (senkuboy0-cyber)',
         'Netmirror': 'Eclipsia',
+        'Eclipsia': 'Eclipsia',
+        'EclipsiaAnime': 'Eclipsia',
+        'LiveSports': 'Eclipsia',
+        'AniVortex': 'FlixVerse (senkuboy0-cyber)',
+        'PvrPlay': 'FlixVerse (senkuboy0-cyber)',
+        'Movies4u': 'FlixVerse (senkuboy0-cyber)',
     };
 
     for (const local of localPlugins) {

@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "totalScrapers": 56,
+  "totalScrapers": 62,
   "generatedAt": "2026-11-07T22:00:00Z",
   "scrapers": [
     {
@@ -129,6 +129,42 @@
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AniKoto.cs3",
       "fileSize": 66387,
+      "lastAnalyzed": "2026-11-07T22:00:00Z"
+    },
+    {
+      "id": "AniVortex",
+      "name": "AniVortex",
+      "internalName": "AniVortex",
+      "version": 7,
+      "pluginClass": "com.anivortex.AniVortexPlugin",
+      "authors": [
+        "senkuboy0-cyber"
+      ],
+      "language": "hi",
+      "description": "AniVortex \u2014 Anime, Movies & TV Series streaming (all languages, subtitles)",
+      "iconUrl": "https://raw.githubusercontent.com/senkuboy0-cyber/FlixVerse/refs/heads/main/AniVortex/icon.png",
+      "tvTypes": [
+        "Movie",
+        "TvSeries",
+        "Anime",
+        "AnimeMovie"
+      ],
+      "isLive": false,
+      "streamCapabilities": {
+        "hls": true,
+        "dash": true,
+        "mkv": false,
+        "drmClearKey": false
+      },
+      "targetDomains": [
+        "api.anivortex.in",
+        "api.tmdb.org"
+      ],
+      "apiEndpoints": [
+        "https://api.tmdb.org/3/search/"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AniVortex.cs3",
+      "fileSize": 69934,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -948,6 +984,93 @@
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
+      "id": "Eclipsia",
+      "name": "Eclipsia",
+      "internalName": "Eclipsia",
+      "version": 30,
+      "pluginClass": "com.eclipsia.EclipsiaPlugin",
+      "authors": [
+        "Eclipsia"
+      ],
+      "language": "en",
+      "description": "Curated collection of Providers",
+      "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "isLive": false,
+      "streamCapabilities": {
+        "hls": true,
+        "dash": true,
+        "mkv": false,
+        "drmClearKey": false
+      },
+      "targetDomains": [
+        "127.0.0.1",
+        "api.themoviedb.org",
+        "catalog.nuvio.tv",
+        "coinsend.to",
+        "image.tmdb.org",
+        "v3-cinemeta.strem.io",
+        "v3.sg.media-imdb.com",
+        "www.imdb.com",
+        "www.themoviedb.org",
+        "www.youtube.com"
+      ],
+      "apiEndpoints": [],
+      "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Eclipsia.cs3",
+      "fileSize": 1171669,
+      "lastAnalyzed": "2026-11-07T22:00:00Z"
+    },
+    {
+      "id": "EclipsiaAnime",
+      "name": "EclipsiaAnime",
+      "internalName": "EclipsiaAnime",
+      "version": 23,
+      "pluginClass": "com.eclipsiaanime.EclipsiaAnimePlugin",
+      "authors": [
+        "Eclipsia"
+      ],
+      "language": "en",
+      "description": "AniList & Kitsu Catalog with Anime Providers",
+      "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
+      "tvTypes": [
+        "Anime",
+        "AnimeMovie",
+        "OVA"
+      ],
+      "isLive": false,
+      "streamCapabilities": {
+        "hls": true,
+        "dash": true,
+        "mkv": false,
+        "drmClearKey": false
+      },
+      "targetDomains": [
+        "127.0.0.1",
+        "anilist.co",
+        "api.themoviedb.org",
+        "coinsend.to",
+        "graphql.anilist.co",
+        "image.tmdb.org",
+        "kitsu.io",
+        "v3-cinemeta.strem.io",
+        "v3.sg.media-imdb.com",
+        "www.imdb.com",
+        "www.themoviedb.org",
+        "www.youtube.com"
+      ],
+      "apiEndpoints": [
+        "https://graphql.anilist.co",
+        "https://kitsu.io/api/edge",
+        "https://kitsu.io/api/edge/"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/EclipsiaAnime.cs3",
+      "fileSize": 1131160,
+      "lastAnalyzed": "2026-11-07T22:00:00Z"
+    },
+    {
       "id": "EinthusanProvider",
       "name": "EinthusanProvider",
       "internalName": "EinthusanProvider",
@@ -1332,6 +1455,41 @@
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
+      "id": "LiveSports",
+      "name": "LiveSports",
+      "internalName": "LiveSports",
+      "version": 10,
+      "pluginClass": "com.playz.PlayzPlugin",
+      "authors": [
+        "Eclipsia"
+      ],
+      "language": "en",
+      "description": "Live Sports Events",
+      "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
+      "tvTypes": [
+        "Live"
+      ],
+      "isLive": true,
+      "streamCapabilities": {
+        "hls": true,
+        "dash": true,
+        "mkv": true,
+        "drmClearKey": true
+      },
+      "targetDomains": [
+        "api.themoviedb.org",
+        "coinsend.to",
+        "reliablewebcenter.online",
+        "strmfree.pk"
+      ],
+      "apiEndpoints": [
+        "https://strmfree.pk/api/v1/streams"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/LiveSports.cs3",
+      "fileSize": 3002517,
+      "lastAnalyzed": "2026-11-07T22:00:00Z"
+    },
+    {
       "id": "M3UPlaylistPlayerProvider",
       "name": "M3UPlaylistPlayerProvider",
       "internalName": "M3UPlaylistPlayerProvider",
@@ -1568,6 +1726,53 @@
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/MovieLinkBDProvider.cs3",
       "fileSize": 64843,
+      "lastAnalyzed": "2026-11-07T22:00:00Z"
+    },
+    {
+      "id": "Movies4u",
+      "name": "Movies4u",
+      "internalName": "Movies4u",
+      "version": 8,
+      "pluginClass": "com.movies4u.Movies4uPlugin",
+      "authors": [
+        "senkuboy0-cyber"
+      ],
+      "language": "hi",
+      "description": "Movies4u Movies and Series (all qualities, TMDB artwork + episode info)",
+      "iconUrl": "https://raw.githubusercontent.com/senkuboy0-cyber/FlixVerse/refs/heads/main/Movies4u/icon.png",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "isLive": false,
+      "streamCapabilities": {
+        "hls": false,
+        "dash": false,
+        "mkv": true,
+        "drmClearKey": false
+      },
+      "targetDomains": [
+        "api.gofile.io",
+        "api.themoviedb.org",
+        "bhdrive.xyz",
+        "dooood.com",
+        "embedwish.com",
+        "filemoon.org",
+        "fuckingfast.net",
+        "g.api.mega.co.nz",
+        "goflix.sbs",
+        "hubcloud.mov",
+        "new12.movies4u.garden",
+        "pixeldrain.com",
+        "pixeldrain.dev",
+        "streamtape.to",
+        "transfer.it"
+      ],
+      "apiEndpoints": [
+        "https://api.themoviedb.org/3/search/"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Movies4u.cs3",
+      "fileSize": 186349,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -1922,6 +2127,42 @@
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/PublicSportsIPTV.cs3",
       "fileSize": 196363,
+      "lastAnalyzed": "2026-11-07T22:00:00Z"
+    },
+    {
+      "id": "PvrPlay",
+      "name": "PvrPlay",
+      "internalName": "PvrPlay",
+      "version": 7,
+      "pluginClass": "com.pvrplay.PvrPlayPlugin",
+      "authors": [
+        "senkuboy0-cyber"
+      ],
+      "language": "hi",
+      "description": "PvrPlay movies and web series with multi audio servers (Hindi, Bengali, Tamil, Telugu, English and more), subtitles and TMDB artwork",
+      "iconUrl": "https://raw.githubusercontent.com/senkuboy0-cyber/FlixVerse/refs/heads/main/PvrPlay/icon.png",
+      "tvTypes": [
+        "Movie",
+        "TvSeries"
+      ],
+      "isLive": false,
+      "streamCapabilities": {
+        "hls": false,
+        "dash": false,
+        "mkv": false,
+        "drmClearKey": false
+      },
+      "targetDomains": [
+        "api.themoviedb.org",
+        "embed.reelsdownload.online",
+        "image.tmdb.org"
+      ],
+      "apiEndpoints": [
+        "https://api.themoviedb.org/3/search/",
+        "https://embed.reelsdownload.online/api/"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/PvrPlay.cs3",
+      "fileSize": 76901,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {

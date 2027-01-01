@@ -518,6 +518,36 @@
     "manifestVersion": 65
   },
   {
+    "id": "Eclipsia",
+    "name": "Eclipsia (34+ Movie & TV Scrapers)",
+    "internalName": "Eclipsia",
+    "version": 30,
+    "types": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
+    "description": "Curated collection of Providers",
+    "fileSize": 1171669,
+    "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Eclipsia.cs3",
+    "manifest": {
+      "pluginClassName": "com.eclipsia.EclipsiaPlugin",
+      "name": "Eclipsia",
+      "version": 30,
+      "requiresResources": true
+    },
+    "discoveredEndpoints": [
+      "http://127.0.0.1",
+      "https://94c8cb9f702d-tmdb-addon.baby-beamup.club",
+      "https://aiometadata.elfhosted.com",
+      "https://api.themoviedb.org",
+      "https://btttr.cc",
+      "https://catalog.nuvio.tv"
+    ],
+    "pluginClassName": "com.eclipsia.EclipsiaPlugin",
+    "manifestVersion": 30
+  },
+  {
     "id": "CineTvProvider",
     "name": "CineTvProvider",
     "internalName": "CineTvProvider",
@@ -712,6 +742,34 @@
     "manifestVersion": 96
   },
   {
+    "id": "PvrPlay",
+    "name": "PvrPlay (Multi-Audio Movies & Series)",
+    "internalName": "PvrPlay",
+    "version": 7,
+    "types": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/senkuboy0-cyber/FlixVerse/refs/heads/main/PvrPlay/icon.png",
+    "description": "PvrPlay movies and web series with multi audio servers (Hindi, Bengali, Tamil, Telugu, English and more), subtitles and TMDB artwork",
+    "fileSize": 76901,
+    "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/PvrPlay.cs3",
+    "manifest": {
+      "pluginClassName": "com.pvrplay.PvrPlayPlugin",
+      "name": "PvrPlay",
+      "version": 7,
+      "requiresResources": false
+    },
+    "discoveredEndpoints": [
+      "https://api.themoviedb.org",
+      "https://dbhnmkjasgbvsdkjbskkvnskjbfckldsnckjbckjnxkjcsknxjvkjxnvcxknvku.pvrplay.fun",
+      "https://embed.reelsdownload.online",
+      "https://image.tmdb.org"
+    ],
+    "pluginClassName": "com.pvrplay.PvrPlayPlugin",
+    "manifestVersion": 7
+  },
+  {
     "id": "EliteStreams",
     "name": "EliteStreams",
     "internalName": "EliteStreams",
@@ -740,6 +798,34 @@
     ],
     "pluginClassName": "com.elitestreams.EliteStreamsPlugin",
     "manifestVersion": 15
+  },
+  {
+    "id": "LiveSports",
+    "name": "LiveSports (Eclipsia Sports Backup)",
+    "internalName": "LiveSports",
+    "version": 10,
+    "types": [
+      "Live"
+    ],
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/livesports.png",
+    "description": "Live Sports Events",
+    "fileSize": 3002517,
+    "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/LiveSports.cs3",
+    "manifest": {
+      "pluginClassName": "com.playz.PlayzPlugin",
+      "name": "LiveSports",
+      "version": 10,
+      "requiresResources": true
+    },
+    "discoveredEndpoints": [
+      "https://api.themoviedb.org",
+      "https://coinsend.to",
+      "https://firebaseremoteconfig.googleapis.com",
+      "https://reliablewebcenter.online",
+      "https://strmfree.pk"
+    ],
+    "pluginClassName": "com.playz.PlayzPlugin",
+    "manifestVersion": 10
   },
   {
     "id": "SportzxProvider",
@@ -1209,6 +1295,67 @@
     "manifestVersion": 36
   },
   {
+    "id": "EclipsiaAnime",
+    "name": "EclipsiaAnime (13+ Anime Scrapers)",
+    "internalName": "EclipsiaAnime",
+    "version": 23,
+    "types": [
+      "Anime",
+      "AnimeMovie",
+      "OVA"
+    ],
+    "iconUrl": "https://cs.eclipsia.dpdns.org/icons/eclipsia.png",
+    "description": "AniList & Kitsu Catalog with Anime Providers",
+    "fileSize": 1131160,
+    "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/EclipsiaAnime.cs3",
+    "manifest": {
+      "pluginClassName": "com.eclipsiaanime.EclipsiaAnimePlugin",
+      "name": "EclipsiaAnime",
+      "version": 23,
+      "requiresResources": true
+    },
+    "discoveredEndpoints": [
+      "http://127.0.0.1",
+      "https://94c8cb9f702d-tmdb-addon.baby-beamup.club",
+      "https://aiometadata.elfhosted.com",
+      "https://anilist.co",
+      "https://api.themoviedb.org",
+      "https://btttr.cc"
+    ],
+    "pluginClassName": "com.eclipsiaanime.EclipsiaAnimePlugin",
+    "manifestVersion": 23
+  },
+  {
+    "id": "Movies4u",
+    "name": "Movies4u (Dual-Audio HD Backup)",
+    "internalName": "Movies4u",
+    "version": 8,
+    "types": [
+      "Movie",
+      "TvSeries"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/senkuboy0-cyber/FlixVerse/refs/heads/main/Movies4u/icon.png",
+    "description": "Movies4u Movies and Series (all qualities, TMDB artwork + episode info)",
+    "fileSize": 186349,
+    "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Movies4u.cs3",
+    "manifest": {
+      "pluginClassName": "com.movies4u.Movies4uPlugin",
+      "name": "Movies4u",
+      "version": 8,
+      "requiresResources": false
+    },
+    "discoveredEndpoints": [
+      "https://api.gofile.io",
+      "https://api.themoviedb.org",
+      "https://bhdrive.xyz",
+      "https://dooood.com",
+      "https://drive.google.com",
+      "https://drive.usercontent.google.com"
+    ],
+    "pluginClassName": "com.movies4u.Movies4uPlugin",
+    "manifestVersion": 8
+  },
+  {
     "id": "DesiSerialsProvider",
     "name": "DesiSerialsProvider",
     "internalName": "DesiSerialsProvider",
@@ -1323,6 +1470,35 @@
     ],
     "pluginClassName": "com.cncverse.GoldenAudiobookPlugin",
     "manifestVersion": 36
+  },
+  {
+    "id": "AniVortex",
+    "name": "AniVortex (Multi-Audio Anime & Shows)",
+    "internalName": "AniVortex",
+    "version": 7,
+    "types": [
+      "Movie",
+      "TvSeries",
+      "Anime",
+      "AnimeMovie"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/senkuboy0-cyber/FlixVerse/refs/heads/main/AniVortex/icon.png",
+    "description": "AniVortex \u2014 Anime, Movies & TV Series streaming (all languages, subtitles)",
+    "fileSize": 69934,
+    "cs3DownloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AniVortex.cs3",
+    "manifest": {
+      "pluginClassName": "com.anivortex.AniVortexPlugin",
+      "name": "AniVortex",
+      "version": 7,
+      "requiresResources": false
+    },
+    "discoveredEndpoints": [
+      "https://api.anivortex.in",
+      "https://api.tmdb.org",
+      "https://image.tmdb.org"
+    ],
+    "pluginClassName": "com.anivortex.AniVortexPlugin",
+    "manifestVersion": 7
   },
   {
     "id": "UHDmoviesProvider",
