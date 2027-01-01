@@ -358,7 +358,7 @@
       ],
       "apiEndpoints": [],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AnimeWorldIndia.cs3",
-      "fileSize": 70859,
+      "fileSize": 70650,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -539,15 +539,15 @@
     },
     {
       "id": "CastleTvProvider",
-      "name": "CastleTvProvider",
+      "name": "CastleTv",
       "internalName": "CastleTvProvider",
-      "version": 48,
-      "pluginClass": "com.cncverse.CastleTvProviderPlugin",
+      "version": 54,
+      "pluginClass": "com.castletv.CastleTvProviderPlugin",
       "authors": [
         "Yogesh"
       ],
       "language": "ta",
-      "description": "Castle TV Movies and Series Provider (Play in VLC or MPV for multi-audio support)",
+      "description": "Castle TV Movies and Series Provider",
       "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
       "tvTypes": [
         "Movie",
@@ -561,14 +561,17 @@
         "drmClearKey": false
       },
       "targetDomains": [
+        "127.0.0.1",
         "api.hlowb.com",
-        "cncverse.pages.dev"
+        "api.themoviedb.org",
+        "image.tmdb.org",
+        "img."
       ],
       "apiEndpoints": [
-        "https://cncverse.pages.dev/api/stats"
+        "https://api.themoviedb.org/3/search/"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/CastleTvProvider.cs3",
-      "fileSize": 88397,
+      "fileSize": 217621,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -1005,7 +1008,7 @@
       ],
       "apiEndpoints": [],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/EliteStreams.cs3",
-      "fileSize": 63735,
+      "fileSize": 63571,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -1755,15 +1758,15 @@
     },
     {
       "id": "Netmirror",
-      "name": "CNC Verse",
+      "name": "NetMirror",
       "internalName": "Netmirror",
-      "version": 118,
-      "pluginClass": "com.horis.cncverse.CNCVersePlugin",
+      "version": 14,
+      "pluginClass": "com.soryn.SorynPlugin",
       "authors": [
         "Yogesh"
       ],
       "language": "hi",
-      "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages",
+      "description": "Netflix, Prime Video, Disney+ & more",
       "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
       "tvTypes": [
         "Movie",
@@ -1771,21 +1774,18 @@
       ],
       "isLive": false,
       "streamCapabilities": {
-        "hls": false,
-        "dash": false,
+        "hls": true,
+        "dash": true,
         "mkv": false,
         "drmClearKey": false
       },
       "targetDomains": [
-        "cncverse.pages.dev",
-        "imgcdn.kim",
-        "net89.cc"
+        "api.themoviedb.org",
+        "coinsend.to"
       ],
-      "apiEndpoints": [
-        "https://cncverse.pages.dev/api/stats"
-      ],
+      "apiEndpoints": [],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Netmirror.cs3",
-      "fileSize": 96705,
+      "fileSize": 795709,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {
@@ -2259,7 +2259,7 @@
       "id": "StreamPlay",
       "name": "StreamPlay",
       "internalName": "StreamPlay",
-      "version": 785,
+      "version": 786,
       "pluginClass": "com.phisher98.StreamPlayPlugin",
       "authors": [
         "Yogesh",
@@ -2607,7 +2607,7 @@
         "https://flixcloud.cc/api/m3u8/"
       ],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/StreamPlay.cs3",
-      "fileSize": 2719047,
+      "fileSize": 2719090,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {

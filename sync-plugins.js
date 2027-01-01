@@ -39,16 +39,27 @@ const UPSTREAM_SOURCES = [
         name: 'Redowan (redowan99)',
         baseUrl: 'https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds',
         manifestUrl: 'https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/plugins.json'
+    },
+    {
+        name: 'FlixVerse (senkuboy0-cyber)',
+        baseUrl: 'https://raw.githubusercontent.com/senkuboy0-cyber/FlixVerse/builds',
+        manifestUrl: 'https://raw.githubusercontent.com/senkuboy0-cyber/FlixVerse/builds/plugins.json'
+    },
+    {
+        name: 'Eclipsia',
+        baseUrl: 'https://cs.eclipsia.dpdns.org',
+        manifestUrl: 'https://cs.eclipsia.dpdns.org/plugins.json'
     }
 ];
 
 const LOCAL_REPO_URL = 'https://github.com/shahrukh-hack/yogesh-streamer-plugins';
 const LOCAL_RAW_BASE = 'https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds';
 const BUNDLED_ASSETS_DIR = path.resolve(__dirname, '../yogesh-streamer/app/src/main/assets/plugins');
+const HTTP_HEADERS = { 'User-Agent': 'YogeshStreamer-Sync/1.0' };
 
 function fetchJson(url) {
     return new Promise((resolve, reject) => {
-        https.get(url, (res) => {
+        https.get(url, { headers: HTTP_HEADERS }, (res) => {
             if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
                 return fetchJson(res.headers.location).then(resolve).catch(reject);
             }
@@ -70,7 +81,7 @@ function fetchJson(url) {
 
 function downloadBinary(url) {
     return new Promise((resolve, reject) => {
-        https.get(url, (res) => {
+        https.get(url, { headers: HTTP_HEADERS }, (res) => {
             if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
                 return downloadBinary(res.headers.location).then(resolve).catch(reject);
             }
@@ -117,11 +128,19 @@ async function main() {
     console.log();
 
     let updatedCount = 0;
+    let statusUpdatedCount = 0;
     const updateLog = [];
 
-const ALIAS_MAP = {
-    'Netmirror': ['CNC Verse', 'CNCVerse', 'Netmirror'],
-};
+    const ALIAS_MAP = {
+        'Netmirror': ['NetMirror', 'Netmirror', 'CNC Verse', 'CNCVerse'],
+        'CastleTvProvider': ['CastleTv', 'CastleTvProvider'],
+    };
+
+    // Pin specific plugins to preferred upstream sources that carry working fixes
+    const PINNED_SOURCES = {
+        'CastleTvProvider': 'FlixVerse (senkuboy0-cyber)',
+        'Netmirror': 'Eclipsia',
+    };
 
     for (const local of localPlugins) {
         // Find best match in upstream sources
@@ -135,8 +154,14 @@ const ALIAS_MAP = {
             ...((ALIAS_MAP[local.name] || []).map(a => a.toLowerCase()))
         ];
 
-        for (const { source, list } of upstreams) {
-            const match = list.find(u => 
+        const pinnedSourceName = PINNED_SOURCES[local.internalName];
+        const candidateUpstreams = pinnedSourceName
+            ? upstreams.filter(({ source }) => source.name === pinnedSourceName)
+            : upstreams;
+        const searchPool = candidateUpstreams.length > 0 ? candidateUpstreams : upstreams;
+
+        for (const { source, list } of searchPool) {
+            const match = list.find(u =>
                 (u.internalName && lookupNames.includes(u.internalName.toLowerCase())) ||
                 (u.name && lookupNames.includes(u.name.toLowerCase()))
             );
@@ -152,13 +177,15 @@ const ALIAS_MAP = {
             continue;
         }
 
+        const isPinned = Boolean(pinnedSourceName && bestSource && bestSource.name === pinnedSourceName);
         const isNewer = bestCandidate.version > local.version;
+        const isPinnedSwitch = isPinned && (bestCandidate.version !== local.version || bestCandidate.fileHash !== local.fileHash);
         const isHashChanged = bestCandidate.version === local.version && bestCandidate.fileHash !== local.fileHash;
 
-        if (isNewer || isHashChanged) {
+        if (isNewer || isPinnedSwitch || isHashChanged) {
             const fileName = path.basename(local.url || `${local.internalName}.cs3`);
-            const downloadUrl = bestCandidate.url.startsWith('http') 
-                ? bestCandidate.url 
+            const downloadUrl = bestCandidate.url.startsWith('http')
+                ? bestCandidate.url
                 : `${bestSource.baseUrl}/${fileName}`;
 
             process.stdout.write(`⬇️  Updating [${local.name}] (v${local.version} -> v${bestCandidate.version}) from ${bestSource.name}... `);
@@ -177,6 +204,9 @@ const ALIAS_MAP = {
                 local.fileSize = bin.length;
                 local.repositoryUrl = LOCAL_REPO_URL;
                 local.url = `${LOCAL_RAW_BASE}/${fileName}`;
+                if (typeof bestCandidate.status === 'number') {
+                    local.status = bestCandidate.status;
+                }
                 if (bestCandidate.description) {
                     local.description = bestCandidate.description;
                 }
@@ -202,19 +232,25 @@ const ALIAS_MAP = {
             } catch (err) {
                 console.log(`ERROR (${err.message})`);
             }
+        } else if (typeof bestCandidate.status === 'number' && local.status !== bestCandidate.status) {
+            console.log(`🔄 Syncing status for [${local.name}]: ${local.status} -> ${bestCandidate.status} [${bestSource.name}]`);
+            local.status = bestCandidate.status;
+            statusUpdatedCount++;
         }
     }
 
     console.log('\n====================================================');
-    if (updatedCount > 0) {
+    if (updatedCount > 0 || statusUpdatedCount > 0) {
         // Save updated plugins.json
         fs.writeFileSync(localManifestPath, JSON.stringify(localPlugins, null, 4));
-        console.log(`✅ Successfully updated ${updatedCount} plugin(s) in plugins.json!`);
+        console.log(`✅ Successfully updated ${updatedCount} plugin(s) and ${statusUpdatedCount} status field(s) in plugins.json!`);
 
-        console.log('\n📋 Summary of Updates:');
-        updateLog.forEach(u => {
-            console.log(` • ${u.name.padEnd(25)} v${u.oldVer} -> v${u.newVer}  (${(u.size/1024).toFixed(1)} KB)  [${u.source}]`);
-        });
+        if (updateLog.length > 0) {
+            console.log('\n📋 Summary of Updates:');
+            updateLog.forEach(u => {
+                console.log(` • ${u.name.padEnd(25)} v${u.oldVer} -> v${u.newVer}  (${(u.size/1024).toFixed(1)} KB)  [${u.source}]`);
+            });
+        }
     } else {
         console.log('✨ All plugins are already up-to-date with upstream!');
     }

@@ -1,7 +1,7 @@
 [
     {
         "iconUrl": "https://anikototv.to/AnikotoTheme/assets/images/favicon.png",
-        "fileHash": "sha256-0f70cfa238a1e2fe3cc9c524bd6457d41f884a53b7763497cecb531b9a66e3b7",
+        "fileHash": "sha256-70a0ef64e4db4a86212545bf44a0efdb0ee07c20ae7034f2267220e8e0497ab1",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 66387,
@@ -22,7 +22,7 @@
     },
     {
         "iconUrl": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://animesuge.cz&size=64",
-        "fileHash": "sha256-e2e483480eb9a132b2512ee7551a3650c0954962dc650b28b18f2b9666b56a11",
+        "fileHash": "sha256-7986323276c95c5eafcb71f058e600615f8a690e9c8355f2062a310a7d7104a7",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 61602,
@@ -43,7 +43,7 @@
     },
     {
         "iconUrl": "https://play-lh.googleusercontent.com/G9s84Cm1TDnKDX2P8nipS_s60cuCnYtjBRRLespF8nivjXmbV9tF1fY37clZhXMLaA",
-        "fileHash": "sha256-a143b69b8578eb70c0025dc9908fae748337c322b339550e7c9c9f5b91f60f26",
+        "fileHash": "sha256-e6eb101441e64a449115d2e18148e9a45035292fd3bca011266f4cd3f7092433",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 104462,
@@ -66,10 +66,10 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
-        "fileHash": "sha256-ec41b64846ef8699652f027065ea8aefbf2ffbdfde4c68f6943c01feef1ee6a2",
+        "fileHash": "sha256-96e4a3a26d33adac3e62f6972dd08a72d310cc84d4bec78ace910dc5d41314d6",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
-        "fileSize": 88397,
+        "fileSize": 217621,
         "status": 1,
         "language": "ta",
         "authors": [
@@ -79,15 +79,15 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 48,
+        "version": 54,
         "internalName": "CastleTvProvider",
-        "description": "Castle TV Movies and Series Provider (Play in VLC or MPV for multi-audio support)",
+        "description": "Castle TV Movies and Series Provider",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/CastleTvProvider.cs3",
         "name": "CastleTvProvider"
     },
     {
         "iconUrl": "https://modapk.world/wp-content/uploads/2025/11/Et-90x90.png",
-        "fileHash": "sha256-46adcc9f35647e2dc09a8bff02646b80e81e16b7b1659b72682d58cd3d9e8199",
+        "fileHash": "sha256-ceee511cba86544d1d898f6f58fda46eb4651648d84efaa7f2a1dcf532201b40",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 60105,
@@ -108,7 +108,7 @@
     },
     {
         "iconUrl": "https://cricfy.pro/wp-content/uploads/2024/11/cropped-cricfytv-2.png",
-        "fileHash": "sha256-0c2edc1eae2b3d0a30c990de0a329b19d93eea1de0e95950ea43a0aa15e82161",
+        "fileHash": "sha256-3639f6d251e97183efef33536fabba2e5908dc255675df241dc3b99871b769bb",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 117798,
@@ -128,7 +128,7 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=desi-serials.to&sz=64",
-        "fileHash": "sha256-0ca2fd41e76f128c561ea4ed76112ecd7165b5d6d606a5cd3d91b79a9ce08827",
+        "fileHash": "sha256-db7184aa5117928cb40f9caf1fa58ffe5270ba5adc86d979f5a59ff08cb043af",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 59458,
@@ -148,11 +148,11 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
-        "fileHash": "sha256-1de2cd2be89dd4b6e8ef4b2a4c87ad4a0d01468b71c599f321191302006b43f3",
+        "fileHash": "sha256-c5a928ee140d8314c02d8fa47e6f9d455741d9e4058adbb375a4dd28d58724c5",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 98985,
-        "status": 0,
+        "status": 1,
         "language": "ta",
         "authors": [
             "Yogesh"
@@ -169,7 +169,7 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
-        "fileHash": "sha256-d1f71e378c52ca22e1c86b1c7c01753231da38db8540fb298400ce4ea2c2be90",
+        "fileHash": "sha256-0486bb7e707999206de546cdec97b784c38cfec422b261e8aacf3b6bec1284ad",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 40185,
@@ -189,7 +189,7 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=goldenaudiobook.com/&sz=64",
-        "fileHash": "sha256-793c781b31d1154e434b45bd9dbd6f028fe8cef981dff6fbb116ba9cda0b4b33",
+        "fileHash": "sha256-b5d22ec6b645564223b8b54d836b16c2fd57bdf1eab0361d36b0a282e53739f7",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 38107,
@@ -209,7 +209,7 @@
     },
     {
         "iconUrl": "https://images.dwncdn.net/images/t_app-icon-l/p/b0c9663c-0d61-4941-b12f-91c58c06189f/1137087733/hdo-box-logo",
-        "fileHash": "sha256-9cdc8403ead8ba3346ea9d3b33eb0b074098733b76503039ad29ff6f665372a3",
+        "fileHash": "sha256-756cf1d027d4a6b74bc9f86834c13d51ead423672ad7a2a9ee813d2d85fb5a38",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 48351,
@@ -230,7 +230,7 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=rezka.ag&sz=64",
-        "fileHash": "sha256-29f3e0dc92733d15824c01592a1e45832a8553727a5bc819a5f501a7fc934eee",
+        "fileHash": "sha256-de4b189ef6bfdb0900ac445f0476f2990ff0d6cc23349728185c36c5f8710775",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 67026,
@@ -252,7 +252,7 @@
     },
     {
         "iconUrl": "https://librivox.org/wp-content/themes/librivox/images/librivox-logo.png",
-        "fileHash": "sha256-2bea563a7716e1cb4fa5029df5a9717d9e53d70b61a61cf761f1bd805fc65bd0",
+        "fileHash": "sha256-d33cfc1a2871ff5507c702fe5e9b643d60b2067ef451f66aaa7afd220d706231",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 36253,
@@ -272,7 +272,7 @@
     },
     {
         "iconUrl": "https://play-lh.googleusercontent.com/V4t4JeQV2Cu9u72hKuqOW5c0IfwcZuuVS1d9PF2uJsW3rlIq-aOMTrT5bABVGaAFTcM=w480-h960-rw",
-        "fileHash": "sha256-935c606b05336bf1e46dc2c4dd5fd13ca4382fed1bf66805c7815aaef7e43c31",
+        "fileHash": "sha256-6229f29ca93f6a5b01c7a9c1c8b8a0812f013a7c75a5b251aeba706249baa34a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 65759,
@@ -292,7 +292,7 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
-        "fileHash": "sha256-e74d8bffb8a9002980e970d2b4d48f99a38646765a13542ef19607835a73d63c",
+        "fileHash": "sha256-53dae5e56ed77789b725d2b7a058c3a3405f1f656a3a3a961031f75acbd182ec",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 118796,
@@ -315,7 +315,7 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
-        "fileHash": "sha256-648d78d9fef4d81692478f80de7ade8cafdcc864b89fb9847dfe9c1da9e79191",
+        "fileHash": "sha256-71230415caa69f40ab78c46e2f76118397f2897c4fcb7e4f274cf346b8154fb6",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 96452,
@@ -336,7 +336,7 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
-        "fileHash": "sha256-318c38f3336ecf2f5bd62d842d623b56a859f29f4e2b40a14aa1e3738c79bff7",
+        "fileHash": "sha256-a31d274110bfcc77abdab36aabfe1f92a084bacc5ce424aae33820a1ba859c60",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 94002,
@@ -357,7 +357,7 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
-        "fileHash": "sha256-0183c9232a1deba2756241604d091f8efc7bf36c64ade55b500f0daa8bfa1ad4",
+        "fileHash": "sha256-7ca7f32f4d8c387cc8989a4018de156cbfac849bee6de479a5a8fc207cd19ddb",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 64843,
@@ -380,7 +380,7 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
-        "fileHash": "sha256-e18d8031725f215619b3ddbbc1c05dcbb4f81fbe6a6a98d12ba2f66ea6fed187",
+        "fileHash": "sha256-86473d9647855d32716fa9b522c0afeb01e10628e9ad9ee13254694be6de1de4",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 40232,
@@ -400,11 +400,11 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
-        "fileHash": "sha256-dabc9026ffc69b01b053ae52ec31c12e9edc5dd2cd31e35fcdd1284dde0ce42d",
+        "fileHash": "sha256-12f6d8f791d45c8864546e5ad3fa58c2952384b9bf04c28b98fb4b3597ab1bad",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 121435,
-        "status": 0,
+        "status": 1,
         "language": "ta",
         "authors": [
             "Yogesh"
@@ -420,7 +420,7 @@
     },
     {
         "iconUrl": "https://cdn.mytuner.mobi/static/ctr/icons/App_192x192/in.png",
-        "fileHash": "sha256-57ff5aa65fc34503909b3c82e20cceef22c8d0d16d79011c569bec318c764644",
+        "fileHash": "sha256-b3f2135b59051b7d908a135e813841749940ed3fe1838f573b6c565f709542a8",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 36367,
@@ -440,7 +440,7 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
-        "fileHash": "sha256-3c36be5ad073a0390609130d9921a5cf0484a0408dd4680f501ec40747134f4d",
+        "fileHash": "sha256-6db44de806cc2bc97ddbf3aaf5a7896f28b5ad059467de6bebe7a4e480c58072",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 111339,
@@ -464,11 +464,11 @@
     },
     {
         "iconUrl": "https://sportzxlive.com/wp-content/uploads/2026/04/cropped-logo-1-2048x1611-1-1024x806.png",
-        "fileHash": "sha256-2256be7dc859ccf04db5399058608f785af1c7b102a4ee33a6bedc2ad3df67c7",
+        "fileHash": "sha256-59d63e66031d6912e93784b299c0fa4653372153220c5b810dc1108bdd0599a1",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 125055,
-        "status": 0,
+        "status": 1,
         "language": "ta",
         "authors": [
             "Yogesh"
@@ -484,7 +484,7 @@
     },
     {
         "iconUrl": "https://play-lh.googleusercontent.com/7geBQBtW_yN70BU81Oi2SoZvYsj5VoYrI4FmUNdqWQlchtExJb7XE_1BQysGzgJ6mBU",
-        "fileHash": "sha256-ea199056199558920aaa4457120ddcb263bf5ffe6e6267950a27de437a8c931a",
+        "fileHash": "sha256-f24072600ac7e308ee8e64dece5089eeb9bbacf4a164573ca34bb547524ddca2",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 65096,
@@ -506,7 +506,7 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
-        "fileHash": "sha256-e739cc99450f7e22189c658283baf23144ded83c95901056e1007db3e5bdfb72",
+        "fileHash": "sha256-c557a7e18eb2351e82ee35ff7577ee9c1bf2200856210ea72860d79e8b0cfd69",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 53392,
@@ -526,7 +526,7 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=tamilian.io&sz=64",
-        "fileHash": "sha256-0db9cbf9afaed31befa99a32c67f8f41d9e77c7a8c5869cd179b1992db3551fe",
+        "fileHash": "sha256-fae06af02fc96ffa6d42f702fb247dc5af8255e2f72218e168a50ff931e4c34f",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 38314,
@@ -546,7 +546,7 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
-        "fileHash": "sha256-d3e3195635dd7281ac72836eaabb97a2e74bfc097fb5c7558948c916931b8929",
+        "fileHash": "sha256-bfe1d8cc557f90da5608e88dfc214929686d9ff289675610991c1466b66febaa",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 35499,
@@ -566,7 +566,7 @@
     },
     {
         "iconUrl": "https://editorialge.com/wp-content/uploads/2023/07/Watch32..jpg",
-        "fileHash": "sha256-be8e1f65582c9e6169bdb1be9414a21183c414b024dfd16532277424ae69c552",
+        "fileHash": "sha256-8bb2dbc8f8f787f5ce3910f6d5cc7b35fbc93fb5e09eb2a16456a235e1db88ad",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 48275,
@@ -587,11 +587,11 @@
     },
     {
         "iconUrl": "https://play-lh.googleusercontent.com/zVq_wAus2snoO-ggyI6IomlsCzfybAozQOGYpBrv71r1--rOYOYWsr_N7DWwVp9t7ro=s248-rw",
-        "fileHash": "sha256-4a4043055b4040c019e5c4ae25e4da959854d663806529cda5c625fe907fe69c",
+        "fileHash": "sha256-a1d62cf8dc1fa2592041f8cc46e2a7ce7a8497ca7bdf4dd60fac13d50e5d3839",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 63371,
-        "status": 0,
+        "status": 1,
         "language": "ta",
         "authors": [
             "Yogesh"
@@ -609,9 +609,9 @@
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
-        "version": 118,
+        "version": 14,
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
-        "fileSize": 96705,
+        "fileSize": 795709,
         "apiVersion": 1,
         "tvTypes": [
             "Movie",
@@ -625,8 +625,8 @@
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Netmirror.cs3",
         "internalName": "Netmirror",
         "status": 1,
-        "fileHash": "sha256-3e2cd6e1a94cb4e230427188b259e5a06992043d9d3c2e69d3da6a13479e9f39",
-        "description": "Netflix, PrimeVideo, Disney+ Hotstar Contents in Multiple Languages"
+        "fileHash": "sha256-d3f0daeb52ee13ed23507120bc3e50d87576f9e31c5d3be5e4b7699e2e83370f",
+        "description": "Netflix, Prime Video, Disney+ & more"
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
@@ -646,7 +646,7 @@
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Bollyflix.cs3",
         "internalName": "Bollyflix",
         "status": 1,
-        "fileHash": "sha256-63b55705c447d45c92939f66127bbe3ffc863c9c0a0a39c3e7571dba32ec13d8",
+        "fileHash": "sha256-d40a3bbfbc97a9160ad40f04bfcb22f352ca666c2f55073a8bf131320abce2bf",
         "description": "Movies and Series upto 4K"
     },
     {
@@ -667,7 +667,7 @@
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/VegaMovies.cs3",
         "internalName": "VegaMovies",
         "status": 1,
-        "fileHash": "sha256-e1ccf7e5d9b807075849aead7d3831d83f991901cd76cff41375442014723767",
+        "fileHash": "sha256-87b53d43bb0236f4ba424e0ba94ddba18d72cd6a86d435b9a37fae9123b0a099",
         "description": "Includes Rogmovies, GokuHD"
     },
     {
@@ -688,7 +688,7 @@
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/HDhub4u.cs3",
         "internalName": "HDhub4u",
         "status": 1,
-        "fileHash": "sha256-80bf264525e8c5e4ffc48a286dd9a72f8190817994b6ec06a8631a007327cc5c"
+        "fileHash": "sha256-ceaf50ed08f82605c02e68e6442ecfc0193e2cbbc979bef1b0d45243245a87d9"
     },
     {
         "iconUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer/master/assets/logos/cinematic_gold_logo_1787579512053.jpg",
@@ -708,7 +708,7 @@
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/UHDmoviesProvider.cs3",
         "internalName": "UHDmoviesProvider",
         "status": 1,
-        "fileHash": "sha256-bc235f0a36d186bdbcce0c16d86c40af4d81afc3b40c5e7d86b158ee82c6ff37",
+        "fileHash": "sha256-ed7b5cad8cc7d3610624ab73cf96f1aacd741968f1d76365e57164865e73d16d",
         "description": "Indian Multi-language 4K Provider"
     },
     {
@@ -729,7 +729,7 @@
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Desicinemas.cs3",
         "internalName": "Desicinemas",
         "status": 1,
-        "fileHash": "sha256-d785c927868ec876bd2c51496028ebdd6cae3ca634391c31c3404f2d62a82426",
+        "fileHash": "sha256-94ba9cdfe4eb554aeea5630e55816bb14933bd16acafc14044235b287c2054a1",
         "description": "Contains BollyZone"
     },
     {
@@ -749,7 +749,7 @@
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/PublicSportsIPTV.cs3",
         "internalName": "PublicSportsIPTV",
         "status": 1,
-        "fileHash": "sha256-ce67f573bfc6b476e78774c25341a5a7c8ea9e31cd75697dac6214c5338b7708",
+        "fileHash": "sha256-fd9486d63ae10f0f81ee2ab3d23965f627861234cf7d97b0f44d69a825ec62d3",
         "description": "Sports Live Streams (FanCode)"
     },
     {
@@ -762,8 +762,8 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AnimeWorldIndia.cs3",
-        "fileHash": "sha256-5d2b9ec3c3f9721b3e1e957de601ec18b504853be7958d0c88d9e208f1b93d63",
-        "fileSize": 70859,
+        "fileHash": "sha256-774eef2552526e7c0072d1825bcdf632244e939eeaa19965a54dee1a75ea9ad1",
+        "fileSize": 70650,
         "status": 1,
         "types": [
             "Movie",
@@ -781,8 +781,8 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/EliteStreams.cs3",
-        "fileHash": "sha256-4946e814b1f4250f02291dd23a9ab143e3eb88dc4e0f803af01920582f33dbed",
-        "fileSize": 63735,
+        "fileHash": "sha256-0761a2c2e079c6f77c0501875967c2cc1844d4e315b195851e2d68b9737242e8",
+        "fileSize": 63571,
         "status": 1,
         "types": [
             "Movie",
@@ -800,7 +800,7 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AllOtt.cs3",
-        "fileHash": "sha256-84793c3cd54d4b123977f6624acdb799f18840bc84586ba361bedd7b12577da7",
+        "fileHash": "sha256-81562026b45202ffbcd773f9dbf353f755523e066c368f12bb8b5be3540d915b",
         "fileSize": 104592,
         "status": 1,
         "types": [
@@ -819,7 +819,7 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/JioTV.cs3",
-        "fileHash": "sha256-4d9a1ede0b153fd30a647cac78eb0f81ef0514ae4815693fa72aa80a5f59c81d",
+        "fileHash": "sha256-298df4860d4377bf1ecd0128e485e9803a0df42a10665eb1e91b5a1ac6a37529",
         "fileSize": 108535,
         "status": 1,
         "types": [
@@ -838,7 +838,7 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/NoirX.cs3",
-        "fileHash": "sha256-8a54d548a9e0f40135091c5ca7f16b528b7fe3e09f98c6e19972efc3a0917e35",
+        "fileHash": "sha256-90a8b9e5a5970c4fa3fed05b2bef25b87311871935a4a050ccb50edea75c683a",
         "fileSize": 80744,
         "status": 1,
         "types": [
@@ -857,7 +857,7 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Moviesmod.cs3",
-        "fileHash": "sha256-e17bd5f48286dca7439d6791e0e108d9b962527f63bbcbbc04fce3af5fe227d5",
+        "fileHash": "sha256-0eefaeeb47f3a7a3e63e374fef10b24970353493d11e7af4641f39e5bd3facd7",
         "fileSize": 320035,
         "status": 1,
         "types": [
@@ -896,7 +896,7 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/FourKHDHub.cs3",
-        "fileHash": "sha256-ce8a17a14d1042f2bcb49bd4f245f64b303c80b4630e7845166a333110cab34f",
+        "fileHash": "sha256-4c84422d11b9d9b161f77be1eeac1506e99fa29351f55254d9b18fba251df210",
         "fileSize": 304254,
         "status": 1,
         "tvTypes": [
@@ -918,7 +918,7 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/MoviesDrive.cs3",
-        "fileHash": "sha256-e77651f82e0ef6a0442440bb936c24fd403a8e32fbfb5ad832de1eaefa20e341",
+        "fileHash": "sha256-256bd4bb0d7954fbd73fe53494c3af41cacbb25fa71c354286655d3b54e154ea",
         "fileSize": 309332,
         "status": 1,
         "tvTypes": [
@@ -942,7 +942,7 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/QuickIPTV.cs3",
-        "fileHash": "sha256-b2d2c100958721e4d085dc202daef2b5cdccd0963dbcd7284bf572802c432b92",
+        "fileHash": "sha256-66f2b75fb79f71b46384d856fa07ee5e5585e9c2670feb91f0522923934fad2e",
         "fileSize": 195549,
         "status": 1,
         "tvTypes": [
@@ -963,7 +963,7 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/Toonstream.cs3",
-        "fileHash": "sha256-3b8fb43afa56fb19414ced807ebeeb894b0e9e86e84bcb6db054a45960bba3c9",
+        "fileHash": "sha256-033bf6e95f5d0af053755190462ef9f57ec5977394ae3a9b85f3db8b3ad57e2e",
         "fileSize": 233839,
         "status": 1,
         "tvTypes": [
@@ -988,7 +988,7 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AnimeDekhoProvider.cs3",
-        "fileHash": "sha256-b9260771b528c5b12c00844204a8f7d7d2692823d047180c20e8ba1a13e6384c",
+        "fileHash": "sha256-1b35f4003eaf6c6d65cb62eb56266f61ba894250b61f7a7c39824177d6530af5",
         "fileSize": 403347,
         "status": 1,
         "tvTypes": [
@@ -1012,7 +1012,7 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AnimePahe.cs3",
-        "fileHash": "sha256-731a7a0042b05515d0bffa0474b415fc2af35f301a3e989a1292e6650b9b0f11",
+        "fileHash": "sha256-4f59ce03a431bb2beb744a79eaa0568a027558542945153e9d09d44e27e361b3",
         "fileSize": 365107,
         "status": 1,
         "tvTypes": [
@@ -1027,7 +1027,7 @@
     {
         "name": "StreamPlay (Multi-API Hollywood & Shows)",
         "internalName": "StreamPlay",
-        "version": 785,
+        "version": 786,
         "description": "#1 best extension based on MultiAPI",
         "authors": [
             "Yogesh",
@@ -1036,8 +1036,8 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/StreamPlay.cs3",
-        "fileHash": "sha256-24769afb18478ee28be74f8a8474179bd8203a5f9bcdab0ecee672412c4136f0",
-        "fileSize": 2719047,
+        "fileHash": "sha256-4e20128f41ca90fa2ee91c981b689fa9ea1a155d0c3e772b9f5653374a32cb9b",
+        "fileSize": 2719090,
         "status": 1,
         "tvTypes": [
             "AsianDrama",
@@ -1063,7 +1063,7 @@
         ],
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/SmartTube.cs3",
-        "fileHash": "sha256-929d20f771e9ff72ff73e5a1906ad1a034665a6b69c944ea3b413d56011c8572",
+        "fileHash": "sha256-685feb57bed22973e09b5bed3eed3043136ff018c8bd747c287b4a6312dd95b5",
         "fileSize": 46373,
         "status": 1,
         "tvTypes": [
@@ -1083,7 +1083,7 @@
         "url": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/SKTechProvider.cs3",
         "repositoryUrl": "https://github.com/shahrukh-hack/yogesh-streamer-plugins",
         "fileSize": 125972,
-        "fileHash": "sha256-04e5b62ffa3e863f081584c82d22c219bdc19a97c446292c3c23988218368704",
+        "fileHash": "sha256-ccad210e61aec0cc8b01bcda361e246e91f3194f5400e38a848910f5b3bf46a5",
         "iconUrl": "https://sktechtv.org/wp-content/uploads/2026/05/sktechtv.webp",
         "apiVersion": 1,
         "status": 1,
@@ -1178,6 +1178,6 @@
         ],
         "iconUrl": "https://banglaplex.one/uploads/system_logo/favicon_61916a9838d38.png",
         "apiVersion": 1,
-        "fileHash": "sha256-ad56e76175ec0caadf86a8c27a8a8b55e9bc2dd2b928406778faa94ed4042169"
+        "fileHash": "sha256-0edf2c0fd2b2966e67b7c60e7a3bd2820709e496f8393e6990cf7194cecf8263"
     }
 ]
