@@ -1,58 +1,58 @@
 {
-  "checkedAt": "2027-01-01T23:07:10.057Z",
+  "checkedAt": "2027-01-02T04:23:15.279Z",
   "totalPlugins": 62,
   "summary": {
-    "healthy": 53,
-    "cf_protected": 4,
+    "healthy": 49,
+    "cf_protected": 7,
     "dynamic": 1,
     "degraded": 0,
-    "down": 4
+    "down": 5
   },
   "sourceProbes": {
     "castle:flixverse": {
       "ok": true,
       "reason": "Device registered & getVideo2 v2.0.7 returned valid videoUrl",
-      "latencyMs": 1134
+      "latencyMs": 1175
     },
     "castle:nivincnc": {
       "ok": false,
       "reason": "getVideo2 v2.0.1 returned inBlacklist=true",
-      "latencyMs": 1411
+      "latencyMs": 1123
     },
     "netmirror:eclipsia": {
-      "ok": true,
-      "reason": "NewTV otp+player returned signed HLS stream for id=83074116",
-      "latencyMs": 842
+      "ok": false,
+      "reason": "otp.php HTTP 403",
+      "latencyMs": 238
     },
     "netmirror:sushan64": {
-      "ok": true,
-      "reason": "checknewtv -> https://tv.imgcdn.kim returned 27 categories",
-      "latencyMs": 541
+      "ok": false,
+      "reason": "main.php HTTP 403",
+      "latencyMs": 495
     },
     "netmirror:nivincnc": {
       "ok": false,
       "reason": "check.php resolved https://net9000.cc, /mobile/home returned HTTP 404",
-      "latencyMs": 379
+      "latencyMs": 341
     },
     "animeworld:raghav": {
       "ok": false,
       "reason": "https://watchanimeworld.one/ (DNS_DEAD)",
-      "latencyMs": 310
+      "latencyMs": 227
     },
     "hdo:vercel": {
       "ok": true,
       "reason": "HTTP 404 (API host reachable)",
-      "latencyMs": 142
+      "latencyMs": 143
     },
     "watch32:peestream": {
       "ok": false,
       "reason": "providers.peestream.in (CONN_REFUSED)",
-      "latencyMs": 1158
+      "latencyMs": 448
     },
     "noirx:site": {
       "ok": false,
       "reason": "noirx.me (TIMEOUT)",
-      "latencyMs": 7169
+      "latencyMs": 7233
     }
   },
   "plugins": {
@@ -89,7 +89,7 @@
     "DesiSerialsProvider": {
       "state": "healthy",
       "manifestStatus": 1,
-      "detail": "https://flow.tvlogy.to (HTTP 200); https://www.desi-serials.to (HTTP 200)"
+      "detail": "https://flow.tvlogy.to (HTTP 200); https://www.desi-serials.to (Cloudflare HTTP 403)"
     },
     "DoFlixProvider": {
       "state": "healthy",
@@ -127,9 +127,9 @@
       "detail": "Dynamic/config-driven or multi-source plugin"
     },
     "MLSBDProvider": {
-      "state": "healthy",
+      "state": "cf_protected",
       "manifestStatus": 1,
-      "detail": "https://gdxfiles.com (HTTP 200); https://hubcloud.foo (DNS_DEAD)"
+      "detail": "https://gdxfiles.com (Cloudflare HTTP 403); https://hubcloud.foo (DNS_DEAD)"
     },
     "MovieBoxProvider": {
       "state": "healthy",
@@ -164,7 +164,7 @@
     "Rtally": {
       "state": "healthy",
       "manifestStatus": 1,
-      "detail": "https://callistanise.com (HTTP 200); https://gdxfiles.com (HTTP 200)"
+      "detail": "https://callistanise.com (HTTP 200); https://gdxfiles.com (Cloudflare HTTP 403)"
     },
     "SportzxProvider": {
       "state": "healthy",
@@ -174,7 +174,7 @@
     "StreamFlixProvider": {
       "state": "healthy",
       "manifestStatus": 1,
-      "detail": "https://api.streamflix.app (HTTP 200); https://example.com (HTTP 200)"
+      "detail": "https://api.streamflix.app (Cloudflare HTTP 403); https://example.com (HTTP 200)"
     },
     "TamilDhoolProvider": {
       "state": "healthy",
@@ -193,7 +193,7 @@
     },
     "Watch32": {
       "state": "down",
-      "manifestStatus": 1,
+      "manifestStatus": 0,
       "detail": "providers.peestream.in (CONN_REFUSED)"
     },
     "XonProvider": {
@@ -202,9 +202,9 @@
       "detail": "https://archive.org (HTTP 200); https://xon-avens.xyz (DNS_DEAD)"
     },
     "Netmirror": {
-      "state": "healthy",
+      "state": "down",
       "manifestStatus": 1,
-      "detail": "Eclipsia OK (NewTV otp+player returned signed HLS stream for id=83074116)"
+      "detail": "Eclipsia FAIL: otp.php HTTP 403"
     },
     "Bollyflix": {
       "state": "healthy",
@@ -237,9 +237,9 @@
       "detail": "https://buymeacoffee.com (Cloudflare HTTP 403); https://enc-dec.app (HTTP 200)"
     },
     "AnimeWorldIndia": {
-      "state": "cf_protected",
+      "state": "healthy",
       "manifestStatus": 1,
-      "detail": "https://buymeacoffee.com (Cloudflare HTTP 403); https://watchanimeworld.top (DNS_DEAD)"
+      "detail": "https://api.anivortex.in (HTTP 404 (API host reachable))"
     },
     "EliteStreams": {
       "state": "healthy",
@@ -258,7 +258,7 @@
     },
     "NoirX": {
       "state": "down",
-      "manifestStatus": 1,
+      "manifestStatus": 0,
       "detail": "noirx.me (TIMEOUT)"
     },
     "Moviesmod": {
@@ -292,9 +292,9 @@
       "detail": "https://as-cdn26.top (DNS_DEAD); https://blakiteapi.xyz (HTTP 200)"
     },
     "AnimeDekhoProvider": {
-      "state": "healthy",
+      "state": "cf_protected",
       "manifestStatus": 1,
-      "detail": "https://animedekho.co (DNS_DEAD); https://animedekho.tv (HTTP 200)"
+      "detail": "https://animedekho.co (DNS_DEAD); https://animedekho.tv (Cloudflare HTTP 403)"
     },
     "AnimePahe": {
       "state": "cf_protected",
@@ -302,9 +302,9 @@
       "detail": "https://animepahe.pw (Cloudflare HTTP 403); https://animepahe\\.[a-z]+ (getaddrinfo EAI_AGAIN animepahe)"
     },
     "StreamPlay": {
-      "state": "healthy",
+      "state": "cf_protected",
       "manifestStatus": 1,
-      "detail": "https://4animo.xyz (Cloudflare HTTP 403); https://a.111477.xyz (HTTP 200)"
+      "detail": "https://4animo.xyz (Cloudflare HTTP 403); https://a.111477.xyz (Cloudflare HTTP 403)"
     },
     "SmartTube": {
       "state": "cf_protected",
@@ -322,19 +322,19 @@
       "detail": "https://1uploadflix.net (HTTP 200); https://9kmovies.info (HTTP 200)"
     },
     "SouthFreak": {
-      "state": "healthy",
+      "state": "cf_protected",
       "manifestStatus": 1,
-      "detail": "https://southfreak.app (HTTP 200)"
+      "detail": "https://southfreak.app (Cloudflare HTTP 403)"
     },
     "MoviPK": {
       "state": "healthy",
       "manifestStatus": 1,
-      "detail": "https://bbupload.to (HTTP 200); https://bembed.net (getaddrinfo EAI_AGAIN bembed.net)"
+      "detail": "https://bbupload.to (HTTP 200); https://bembed.net (TIMEOUT)"
     },
     "BanglaPlex": {
       "state": "healthy",
       "manifestStatus": 1,
-      "detail": "https://banglaplex.click (HTTP 200); https://bpx.rpmvid.site (HTTP 200)"
+      "detail": "https://banglaplex.click (Cloudflare HTTP 403); https://bpx.rpmvid.site (HTTP 200)"
     },
     "Eclipsia": {
       "state": "healthy",
@@ -364,7 +364,7 @@
     "Movies4u": {
       "state": "cf_protected",
       "manifestStatus": 1,
-      "detail": "https://bhdrive.xyz (DNS_DEAD); https://dooood.com (Cloudflare HTTP 403)"
+      "detail": "https://bhdrive.xyz (TIMEOUT); https://dooood.com (Cloudflare HTTP 403)"
     }
   }
 }

@@ -56,41 +56,40 @@
       "id": "AllOtt",
       "name": "AllOtt",
       "internalName": "AllOtt",
-      "version": 33,
+      "version": 34,
       "pluginClass": "com.allforu.allott.AllOttPlugin",
       "authors": [
         "AllForU"
       ],
       "language": "en",
-      "description": "AllOtt - Netflix, Hotstar, Disney+, Prime Video, SonyLIV, Crunchyroll & MX Player in ONE install (Server 1 + multi-audio playback)",
+      "description": "AllOtt - Netflix, Hotstar, Disney+ & Prime Video in ONE install (multi-audio playback)",
       "iconUrl": "https://raw.githubusercontent.com/RVRBEAST76/allforu-repo/main/allforu-logo.jpg",
       "tvTypes": [],
       "isLive": false,
       "streamCapabilities": {
         "hls": true,
-        "dash": true,
+        "dash": false,
         "mkv": false,
         "drmClearKey": false
       },
       "targetDomains": [
         "127.0.0.1",
         "buymeacoffee.com",
-        "dns.google",
-        "embed.filmu.in",
-        "g.vidgold.vip",
-        "movieboxonline.net",
-        "net78.cc",
-        "player.moonflix.website",
-        "player.vidgold.net",
+        "imgcdn.kim",
+        "mobidetect.cc",
+        "mobiledetect.app",
+        "net52.cc",
+        "net89.cc",
+        "net90.cc",
+        "netmirror.app",
         "rzp.io",
-        "t.me"
+        "t.me",
+        "tv.imgcdn.kim",
+        "www.net90.cc"
       ],
-      "apiEndpoints": [
-        "https://net78.cc/api/catalog/season/",
-        "https://net78.cc/api/embed-tmdb/"
-      ],
+      "apiEndpoints": [],
       "downloadUrl": "https://raw.githubusercontent.com/shahrukh-hack/yogesh-streamer-plugins/builds/AllOtt.cs3",
-      "fileSize": 104592,
+      "fileSize": 157584,
       "lastAnalyzed": "2026-11-07T22:00:00Z"
     },
     {

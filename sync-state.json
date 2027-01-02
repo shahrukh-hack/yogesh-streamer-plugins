@@ -305,11 +305,11 @@
   },
   "AllOtt": {
     "source": "AllForU (RVRBEAST76)",
-    "upstreamVersion": 15,
-    "upstreamHash": "sha256-a80ccd52c10f67634637ac811e584453f7aa911d57f67502d3d3dce05ab13a79",
-    "effectiveVersion": 33,
+    "upstreamVersion": 16,
+    "upstreamHash": "sha256-06616512c35f3db73f0301cb40f5184bf43e1b60c0a5c5e5b327635fe6d6f385",
+    "effectiveVersion": 34,
     "failover": false,
-    "updatedAt": "2027-01-01T22:43:48.740Z"
+    "updatedAt": "2027-01-02T04:23:18.339Z"
   },
   "JioTV": {
     "source": "AllForU (RVRBEAST76)",
